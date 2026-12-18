@@ -4,6 +4,7 @@
   <author>xzihnago</author>
   <supportedVersions>
     <li>1.7</li>
+    <li>1.6</li>
   </supportedVersions>
   <packageId>rjw.lang.cht</packageId>
   <loadAfter>
