@@ -31,7 +31,7 @@
   <CumDecreaseSerum.ingestible.ingestReportString>飲用{0}。</CumDecreaseSerum.ingestible.ingestReportString>
 
   <TighteningSerumAnal.label>肛門收縮血清</TighteningSerumAnal.label>
-  <TighteningSerumAnal.description>收緊使用者的肛門...</TighteningSerumAnal.description>
+  <TighteningSerumAnal.description>收緊使用者的肛門…</TighteningSerumAnal.description>
   <TighteningSerumAnal.ingestible.ingestCommandString>飲用{0}</TighteningSerumAnal.ingestible.ingestCommandString>
   <TighteningSerumAnal.ingestible.ingestReportString>飲用{0}。</TighteningSerumAnal.ingestible.ingestReportString>
 
