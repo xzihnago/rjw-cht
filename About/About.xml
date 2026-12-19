@@ -8,96 +8,112 @@
   </supportedVersions>
   <packageId>rjw.lang.cht</packageId>
   <loadAfter>
-    <!--
-    MARK: 1.6
-    -->
+    <!-- =======================        RJW         ======================= -->
     <li>rim.job.world</li>
+
     <!-- =======================     Animations     ======================= -->
     <li>c0ffee.rimworld.animations</li>
-    <li>teacher.uap</li>
     <li>eltoro.anims</li>
+    <li>teacher.uap</li>
+
     <!-- =======================   Body Graphics    ======================= -->
+    <!-- Sized Apparel Zero -->
     <li>otyoty.sizedapparel</li>
+    <!-- SA0 Apparel -->
     <li>akt.lewdclothes</li>
     <li>qa.lewdclothes</li>
     <li>hehehew.sizedapparelforslaves</li>
+
     <!-- =======================      Clothing      ======================= -->
-    <li>rimworld.ekss.rjwex</li>
+    <!-- Bondage, Accessories -->
     <li>rim.job.world.onahole.ext</li>
+    <li>rimworld.ekss.rjwex</li>
+
     <!-- =======================    DLC Support     ======================= -->
-    <li>rjw.sexperience.ideology</li>
+    <!-- Ideology -->
     <li>c0ffee.rjw.ideologyaddons</li>
-    <li>c0ffee.rjw.events</li>
     <li>calamabanana.rjw.brothelcolony</li>
-    <li>vegapnk.rjw.genes</li>
+    <li>c0ffee.rjw.events</li>
+    <li>rjw.sexperience.ideology</li>
+    <!-- Biotech -->
     <li>euclidean.fantasyraces</li>
+    <li>vegapnk.rjw.genes</li>
+
     <!-- ======================= More RJW Mechanics ======================= -->
+    <!-- Larger Add-ons -->
+    <li>eltoro.baddon</li>
+    <li>abscon.privacy.please</li>
     <li>rjw.menstruation</li>
     <li>jaaldabaoth.rjw.menstruation.resources</li>
-    <li>abscon.privacy.please</li>
     <li>rjw.sexperience</li>
-    <li>eltoro.baddon</li>
-    <li>rjw.std</li>
+    <li>lustlicentia.rjwlabs</li>
+    <li>lustlicentiastretch.rjwlabs</li>
+    <!-- Smaller Add-Ons -->
     <li>rjw.fb</li>
     <li>rjw.fc</li>
     <li>rjw.fh</li>
+    <li>rjw.std</li>
+    <li>ed86.rjwia</li>
+    <!-- Cum and Milk -->
     <li>vegapnk.cumpilation</li>
     <li>rjw.cum</li>
+    <li>rjw.milk.humanoid</li>
+
     <!-- =======================     Race Mods      ======================= -->
     <li>asmr.rjw.racesupport</li>
-
-    <!--
-    MARK: 1.5
-    -->
-    <!-- ======================= More RJW Mechanics ======================= -->
-    <li>lustlicentia.rjwlabs</li>
-    <li>lustlicentiastretch.rjwlabs</li>
-    <li>ed86.rjwia</li>
-    <li>rjw.milk.humanoid</li>
   </loadAfter>
   <description><![CDATA[
 RJW 與部分附加模組的中文化，包含以下模組
 
-<color=#FFD800><size=24>== 1.6 ==</size></color>
-    • RimJobWorld
+<size=18>RJW</size>
+  • <color=#FFFF00>1.6</color> RimJobWorld
 
-    • Rimworld Animations 2.0
-    • Ultimate Animation Pack
-    • ElToros Bestiality Animations
+<size=18>Animations</size>
+  • <color=#FFFF00>1.6</color> Rimworld Animations 2.0
+  • <color=#FFFF00>1.6</color> ElToros Bestiality Animations
+  • <color=#FFFF00>1.6</color> Ultimate Animation Pack
 
-    • Sized Apparel for RJW (SAR version)
-    • AKT_LewdClothes
-    • RJW QA LewdClothes
-    • Sized Apparel for Slaves
+<size=18>Body Graphics</size>
+  • <color=#FFFF00>1.6</color> Sized Apparel for RJW (SAR version)
+  • <color=#FFFF00>1.6</color> AKT_LewdClothes
+  • <color=#FFFF00>1.6</color> RJW QA LewdClothes
+  • <color=#FFFF00>1.6</color> Sized Apparel for Slaves
 
-    • RimJobWorld - Extension
-    • RimJobWorld - Onahole Extension
+<size=18>Clothing</size>
+  • <color=#FFFF00>1.6</color> RimJobWorld - Onahole Extension
+  • <color=#FFFF00>1.6</color> RimJobWorld - Extension
 
-    • RJW Sexperience Ideology
-    • C0ffeeRIA
-    • RJW-Events
-    • RimJobWorld - Brothel Colony
-    • RJW Genes
-    • Fantasy Races
+<size=18>DLC Support</size>
+  <size=14>Ideology</size>
+    • <color=#FFFF00>1.6</color> C0ffeeRIA
+    • <color=#FFFF00>1.6</color> RimJobWorld - Brothel Colony
+    • <color=#FFFF00>1.6</color> RJW-Events
+    • <color=#FFFF00>1.6</color> RJW Sexperience Ideology
+  <size=14>Biotech</size>
+    • <color=#FFFF00>1.6</color> Fantasy Races
+    • <color=#FFFF00>1.6</color> RJW Genes
 
-    • RJW Menstruation Cycle
-    • RJW Menstruation - Resources
-    • Privacy, Please!
-    • RJW Sexperience
-    • ElToros Bestiality Addon
-    • RimJobWorld - STD
-    • RimJobWorld - FB
-    • RimJobWorld - FC
-    • RimJobWorld - FH
-    • Cumpilation
-    • RimJobWorld - Cum
+<size=18>More RJW Mechanics</size>
+  <size=14>Larger Add-ons</size>
+    • <color=#FFFF00>1.6</color> ElToros Bestiality Addon
+    • <color=#FFFF00>1.6</color> Privacy, Please!
+    • <color=#FFFF00>1.6</color> RJW Menstruation Cycle
+    • <color=#FFFF00>1.6</color> RJW Menstruation - Resources
+    • <color=#FFFF00>1.6</color> RJW Sexperience
+    • <color=#FF0000>1.5RJW5.4</color> RimJobWorld - Licentia Labs
+    • <color=#FF0000>1.5</color> RimJobWorld - Licentia Labs Stretching Edition
+  <size=14>Smaller Add-ons</size>
+    • <color=#FFFF00>1.6</color> RimJobWorld - FB
+    • <color=#FFFF00>1.6</color> RimJobWorld - FC
+    • <color=#FFFF00>1.6</color> RimJobWorld - FH
+    • <color=#FFFF00>1.6</color> RimJobWorld - STD
+    • <color=#FF0000>1.5RJW5.4</color> RimJobWorld - Interaction Addon
+  <size=14>Cum and Milk</size>
+    • <color=#FFFF00>1.6</color> Cumpilation
+    • <color=#FFFF00>1.6</color> RimJobWorld - Cum
+    • <color=#FF0000>1.5</color> RimJobWorld - Milkable Colonists
 
-    • RJW Race Support
-
-<color=#FFD800><size=24>== 1.5 ==</size></color>
-    • (1.5RJW5.4) RimJobWorld - Licentia Labs
-    • RimJobWorld - Licentia Labs Stretching Edition
-    • (1.5RJW5.4) RimJobWorld - Interaction Addon
-    • RimJobWorld - Milkable Colonists
+<size=18>Race Mods</size>
+  • <color=#FFFF00>1.6</color> RJW Race Support
 ]]></description>
 </ModMetaData>

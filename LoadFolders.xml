@@ -1,90 +1,84 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <default>
-    <!--
-    MARK: 1.6
-    -->
+    <!-- =================================        RJW         ================================= -->
     <li IfModActive="rim.job.world">RJW/rim.job.world</li>
     <li IfModActive="sarg.rimbees">RJW/rim.job.world_sarg.rimbees</li>
-    <!-- ===========================================     Animations     =========================================== -->
+
+    <!-- =================================     Animations     ================================= -->
     <li IfModActive="c0ffee.rimworld.animations">Animations/c0ffee.rimworld.animations</li>
+    <li IfModActive="eltoro.anims">Animations/eltoro.anims</li>
     <li IfModActive="teacher.uap">Animations/teacher.uap</li>
     <li IfModActive="teacher.uap">Animations/teacher.uap_cryptidfarmer.stripper</li>
-    <li IfModActive="eltoro.anims">Animations/eltoro.anims</li>
-    <!-- ===========================================   Body Graphics    =========================================== -->
+
+    <!-- =================================   Body Graphics    ================================= -->
     <!-- Sized Apparel Zero -->
     <li IfModActive="otyoty.sizedapparel">Body Graphics/Sized Apparel Zero/otyoty.sizedapparel</li>
     <!-- SA0 Apparel -->
     <li IfModActive="akt.lewdclothes">Body Graphics/SA0 Apparel/akt.lewdclothes</li>
     <li IfModActive="qa.lewdclothes">Body Graphics/SA0 Apparel/qa.lewdclothes</li>
     <li IfModActive="hehehew.sizedapparelforslaves">Body Graphics/SA0 Apparel/hehehew.sizedapparelforslaves</li>
-    <!-- ===========================================      Clothing      =========================================== -->
+
+    <!-- =================================      Clothing      ================================= -->
     <!-- Bondage, Accessories -->
-    <li IfModActive="rimworld.ekss.rjwex">Clothing/Bondage, Accessories/rimworld.ekss.rjwex</li>
     <li IfModActive="rim.job.world.onahole.ext">Clothing/Bondage, Accessories/rim.job.world.onahole.ext</li>
     <li IfModActive="rim.job.world.onahole.ext">Clothing/Bondage, Accessories/rim.job.world.onahole.ext_rjw.menstruation</li>
-    <!-- ===========================================    DLC Support     =========================================== -->
+    <li IfModActive="rimworld.ekss.rjwex">Clothing/Bondage, Accessories/rimworld.ekss.rjwex</li>
+
+    <!-- =================================    DLC Support     ================================= -->
     <!-- Ideology -->
-    <li IfModActive="rjw.sexperience.ideology">DLC Support/Ideology/rjw.sexperience.ideology</li>
     <li IfModActive="c0ffee.rjw.ideologyaddons">DLC Support/Ideology/c0ffee.rjw.ideologyaddons_akaster.equalmilking</li>
     <li IfModActive="c0ffee.rjw.ideologyaddons">DLC Support/Ideology/c0ffee.rjw.ideologyaddons_c0ffee.rjw.events</li>
-    <li IfModActive="c0ffee.rjw.events">DLC Support/Ideology/c0ffee.rjw.events</li>
     <li IfModActive="calamabanana.rjw.brothelcolony">DLC Support/Ideology/calamabanana.rjw.brothelcolony</li>
     <li IfModActive="calamabanana.rjw.brothelcolony">DLC Support/Ideology/calamabanana.rjw.brothelcolony_ideology</li>
     <li IfModActive="calamabanana.rjw.brothelcolony">DLC Support/Ideology/calamabanana.rjw.brothelcolony_biotech</li>
+    <li IfModActive="c0ffee.rjw.events">DLC Support/Ideology/c0ffee.rjw.events</li>
+    <li IfModActive="rjw.sexperience.ideology">DLC Support/Ideology/rjw.sexperience.ideology</li>
     <!-- Biotech -->
-    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes</li>
-    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_vegapnk.cumpilation</li>
-    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_asmr.rjw.racesupport</li>
     <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces</li>
     <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_ideology</li>
     <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_rim.job.world</li>
     <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_sarg.alphagenes</li>
     <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_redmattis.bigsmall.core</li>
     <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_3hstltd.wolf.gene</li>
-    <!-- =========================================== More RJW Mechanics =========================================== -->
+    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes</li>
+    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_vegapnk.cumpilation</li>
+    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_asmr.rjw.racesupport</li>
+    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_lustlicentia.rjwlabs</li>
+
+    <!-- ================================= More RJW Mechanics ================================= -->
     <!-- Larger Add-ons -->
+    <li IfModActive="eltoro.baddon">More RJW Mechanics/Larger Add-ons/eltoro.baddon</li>
+    <li IfModActive="eltoro.baddon">More RJW Mechanics/Larger Add-ons/eltoro.baddon_rim.job.world</li>
+    <li IfModActive="eltoro.baddon">More RJW Mechanics/Larger Add-ons/eltoro.baddon_rjw.sexperience.ideology</li>
+    <li IfModActive="abscon.privacy.please">More RJW Mechanics/Larger Add-ons/abscon.privacy.please</li>
     <li IfModActive="rjw.menstruation">More RJW Mechanics/Larger Add-ons/rjw.menstruation</li>
     <li IfModActive="rjw.menstruation">More RJW Mechanics/Larger Add-ons/rjw.menstruation_ideology</li>
     <li IfModActive="rjw.menstruation">More RJW Mechanics/Larger Add-ons/rjw.menstruation_rjw.quirks</li>
     <li IfModActive="eltoro.rjw.menstruation.resources">More RJW Mechanics/Larger Add-ons/eltoro.rjw.menstruation.resources</li>
-    <li IfModActive="abscon.privacy.please">More RJW Mechanics/Larger Add-ons/abscon.privacy.please</li>
     <li IfModActive="rjw.sexperience">More RJW Mechanics/Larger Add-ons/rjw.sexperience</li>
     <li IfModActive="rjw.sexperience">More RJW Mechanics/Larger Add-ons/rjw.sexperience_vanillaexpanded.vanillasocialinteractionsexpanded</li>
     <li IfModActive="rjw.sexperience">More RJW Mechanics/Larger Add-ons/rjw.sexperience_vanillaexpanded.skills</li>
-    <li IfModActive="eltoro.baddon">More RJW Mechanics/Larger Add-ons/eltoro.baddon</li>
-    <li IfModActive="eltoro.baddon">More RJW Mechanics/Larger Add-ons/eltoro.baddon_rim.job.world</li>
-    <li IfModActive="eltoro.baddon">More RJW Mechanics/Larger Add-ons/eltoro.baddon_rjw.sexperience.ideology</li>
+    <li IfModActive="rjw.sexperience" IfModNotActive="vegapnk.cumpilation">More RJW Mechanics/Larger Add-ons/rjw.sexperience_rjw.cum</li>
+    <li IfModActive="rjw.sexperience" IfModNotActive="vegapnk.cumpilation">More RJW Mechanics/Larger Add-ons/rjw.sexperience_vegapnk.cumpilation</li>
+    <li IfModActive="lustlicentia.rjwlabs">More RJW Mechanics/Larger Add-ons/lustlicentia.rjwlabs</li>
+    <li IfModActive="lustlicentiastretch.rjwlabs">More RJW Mechanics/Larger Add-ons/lustlicentiastretch.rjwlabs</li>
     <!-- Smaller Add-Ons -->
-    <li IfModActive="rjw.std">More RJW Mechanics/Smaller Add-Ons/rjw.std</li>
     <li IfModActive="rjw.fb">More RJW Mechanics/Smaller Add-Ons/rjw.fb</li>
     <li IfModActive="rjw.fc">More RJW Mechanics/Smaller Add-Ons/rjw.fc</li>
     <li IfModActive="rjw.fh">More RJW Mechanics/Smaller Add-Ons/rjw.fh</li>
+    <li IfModActive="rjw.std">More RJW Mechanics/Smaller Add-Ons/rjw.std</li>
+    <li IfModActive="ed86.rjwia">More RJW Mechanics/Smaller Add-Ons/ed86.rjwia</li>
     <!-- Cum and Milk -->
     <li IfModActive="vegapnk.cumpilation">More RJW Mechanics/Cum and Milk/vegapnk.cumpilation</li>
     <li IfModActive="vegapnk.cumpilation">More RJW Mechanics/Cum and Milk/vegapnk.cumpilation_ludeon.rimworld.ideology</li>
     <li IfModActive="vegapnk.cumpilation">More RJW Mechanics/Cum and Milk/vegapnk.cumpilation_ludeon.rimworld.biotech</li>
     <li IfModActive="vegapnk.cumpilation" IfModNotActive="winderig.processor">More RJW Mechanics/Cum and Milk/vegapnk.cumpilation_winderig.processor</li>
     <li IfModActive="rjw.cum">More RJW Mechanics/Cum and Milk/rjw.cum</li>
-    <!-- ===========================================     Race Mods      =========================================== -->
+    <li IfModActive="rjw.milk.humanoid">More RJW Mechanics/Cum and Milk/rjw.milk.humanoid</li>
+
+    <!-- =================================     Race Mods      ================================= -->
     <li IfModActive="asmr.rjw.racesupport">Race Mods/asmr.rjw.racesupport</li>
     <li IfModActive="asmr.rjw.racesupport">Race Mods/asmr.rjw.racesupport_rim.job.world</li>
-
-    <!--
-    MARK: 1.5
-    -->
-    <!-- ===========================================    DLC Support     =========================================== -->
-    <!-- Biotech -->
-    <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_lustlicentia.rjwlabs</li>
-    <!-- =========================================== More RJW Mechanics =========================================== -->
-    <!-- Larger Add-ons -->
-    <li IfModActive="lustlicentia.rjwlabs">More RJW Mechanics/Larger Add-ons/lustlicentia.rjwlabs</li>
-    <li IfModActive="lustlicentiastretch.rjwlabs">More RJW Mechanics/Larger Add-ons/lustlicentiastretch.rjwlabs</li>
-    <li IfModActive="rjw.sexperience" IfModNotActive="vegapnk.cumpilation">More RJW Mechanics/Larger Add-ons/rjw.sexperience_rjw.cum</li>
-    <li IfModActive="rjw.sexperience" IfModNotActive="vegapnk.cumpilation">More RJW Mechanics/Larger Add-ons/rjw.sexperience_vegapnk.cumpilation</li>
-    <!-- Smaller Add-Ons -->
-    <li IfModActive="ed86.rjwia">More RJW Mechanics/Smaller Add-Ons/ed86.rjwia</li>
-    <!-- Cum and Milk -->
-    <li IfModActive="rjw.milk.humanoid">More RJW Mechanics/Cum and Milk/rjw.milk.humanoid</li>
   </default>
 </loadFolders>
