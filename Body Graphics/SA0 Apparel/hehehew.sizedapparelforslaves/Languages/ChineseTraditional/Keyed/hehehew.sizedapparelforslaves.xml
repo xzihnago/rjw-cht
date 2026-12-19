@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Slave collar "put on" (CompUseEffect_PutOn) -->
+  <SAS_PutOn>{TARGET_nameDef}現在穿著{ITEM}。</SAS_PutOn>
+  <SAS_PutOnResisted>{TARGET_nameDef}奮力抵抗{ITEM}。</SAS_PutOnResisted>
+</LanguageData>

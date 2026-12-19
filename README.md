@@ -24,7 +24,7 @@ RJW 與部分附加模組的中文化。<br />
 | `1.7` [Sized Apparel for RJW (SAR version)](https://gitgud.io/jikulopo/sized-apparel-zero) | `dd6f446` `2026-11-30` | 補全（紋身） |
 | `1.7` [AKT_LewdClothes](https://gitgud.io/TeH_Dav/akt-lewd-clothes)                        | `13b0dd0` `2026-10-25` | 完整         |
 | `1.6` [RJW QA LewdClothes](https://gitgud.io/TeH_Dav/qa-lewd-clothes)                      | `3f2ee90` `2026-05-11` | 完整         |
-| `1.6` [Sized Apparel for Slaves](https://gitgud.io/cptyossarian/sized-apparel-for-slaves)  | `a3130e2` `2025-10-03` | 完整         |
+| `1.7` [Sized Apparel for Slaves](https://gitgud.io/cptyossarian/sized-apparel-for-slaves)  | `e4cb828` `2026-12-10` | 完整         |
 
 | Clothing                                                                                              | 版本                   | 備註 |
 | ----------------------------------------------------------------------------------------------------- | ---------------------- | ---- |
