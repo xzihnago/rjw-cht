@@ -78,7 +78,7 @@ def check_duplicate_defs():
             print()
 
 
-with open(f"{script_dir}/duplicate_checker_ignore.json", "r", encoding="utf-8") as f:
+with open(script_dir / "duplicate_checker_ignore.json", "r", encoding="utf-8") as f:
     ignore_list = json.load(f)
 
 check_duplicate_file()
