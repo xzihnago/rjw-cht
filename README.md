@@ -14,15 +14,15 @@ RJW 與部分附加模組的中文化。<br />
 
 | Animations                                                                          | 版本                   | 備註 |
 | ----------------------------------------------------------------------------------- | ---------------------- | ---- |
-| `1.6` [Rimworld Animations 2.0](https://gitgud.io/c0ffeeeeeeee/rimworld-animations) | `dbe300d` `2025-10-14` | 完整 |
-| `1.6` [ElToros Bestiality Animations](https://gitgud.io/ElToro/rjw-elt-anim)        | `49339ec` `2026-08-04` | 完整 |
+| `1.6` [Rimworld Animations 2.0](https://gitgud.io/c0ffeeeeeeee/rimworld-animations) | `084f354` `2026-10-13` | 完整 |
+| `1.7` [ElToros Bestiality Animations](https://gitgud.io/ElToro/rjw-elt-anim)        | `a0263ca` `2026-11-17` | 完整 |
 | `1.6` [Ultimate Animation Pack](https://gitgud.io/Teacher/UAP)                      | `cf2c2a5` `2026-08-28` | 完整 |
 
 | Body Graphics                                                                              | 版本                   | 備註         |
 | ------------------------------------------------------------------------------------------ | ---------------------- | ------------ |
 | Sized Apparel Zero                                                                         |                        |              |
-| `1.6` [Sized Apparel for RJW (SAR version)](https://gitgud.io/jikulopo/sized-apparel-zero) | `cb06036` `2026-07-08` | 補全（紋身） |
-| `1.6` [AKT_LewdClothes](https://gitgud.io/TeH_Dav/akt-lewd-clothes)                        | `e329bd1` `2026-05-11` | 完整         |
+| `1.7` [Sized Apparel for RJW (SAR version)](https://gitgud.io/jikulopo/sized-apparel-zero) | `dd6f446` `2026-11-30` | 補全（紋身） |
+| `1.7` [AKT_LewdClothes](https://gitgud.io/TeH_Dav/akt-lewd-clothes)                        | `13b0dd0` `2026-10-25` | 完整         |
 | `1.6` [RJW QA LewdClothes](https://gitgud.io/TeH_Dav/qa-lewd-clothes)                      | `3f2ee90` `2026-05-11` | 完整         |
 | `1.6` [Sized Apparel for Slaves](https://gitgud.io/cptyossarian/sized-apparel-for-slaves)  | `a3130e2` `2025-10-03` | 完整         |
 
@@ -36,12 +36,12 @@ RJW 與部分附加模組的中文化。<br />
 | --------------------------------------------------------------------------------------- | ---------------------- | ---------------------------- |
 | Ideology                                                                                |                        |                              |
 | `1.6` [C0ffeeRIA](https://gitgud.io/Ryufais/coffees-rjw-ideology-addons)                | `f7deada` `2026-01-07` | 完整                         |
-| `1.6` [RimJobWorld - Brothel Colony](https://gitgud.io/CalamaBanana/rjw-brothel-colony) | `5e7d665` `2026-07-09` | 完整                         |
+| `1.6` [RimJobWorld - Brothel Colony](https://gitgud.io/CalamaBanana/rjw-brothel-colony) | `8f74621` `2026-10-17` | 完整                         |
 | `1.6` [RJW-Events](https://gitgud.io/Nalzurin/rjw-events)                               | `7c8a853` `2025-09-04` | 完整                         |
 | `1.6` [RJW Sexperience Ideology](https://gitgud.io/amevarashi/rjw-sexperience-ideology) | `a8a17fe` `2026-03-11` | 完整                         |
 | Biotech                                                                                 |                        |                              |
 | `1.6` [Fantasy Races](https://gitgud.io/Euclidean/Fantasy-Races)                        | `1f79872` `2026-07-20` | 完整                         |
-| `1.6` [RJW Genes](https://github.com/vegapnk/RJW-Genes)                                 | `59e8e2a` `2026-07-23` | 完整（部分跨模組支援未翻譯） |
+| `1.6` [RJW Genes](https://github.com/vegapnk/RJW-Genes)                                 | `324a567` `2026-10-14` | 完整（部分跨模組支援未翻譯） |
 
 | More RJW Mechanics                                                                                        | 版本                   | 備註 |
 | --------------------------------------------------------------------------------------------------------- | ---------------------- | ---- |
