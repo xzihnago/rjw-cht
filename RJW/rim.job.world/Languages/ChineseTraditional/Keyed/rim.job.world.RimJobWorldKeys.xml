@@ -73,6 +73,7 @@
 - 只能指定一次
 - 無法取消
 ]]></ForHeroDesc>
+  <ForHeroIsHero>已被指定為主角</ForHeroIsHero>
   <ForHeroRefuse1Desc>這是其他玩家的主角</ForHeroRefuse1Desc>
   <ForHeroRefuse2Desc>你無法變更此決定</ForHeroRefuse2Desc>
   <ForHeroRefuseHCDesc>硬核模式下的非主角殖民者</ForHeroRefuseHCDesc>

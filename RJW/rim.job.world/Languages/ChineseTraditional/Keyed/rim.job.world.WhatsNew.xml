@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RJW_WhatsNew_Title>RimJobWorld {0} 的新內容</RJW_WhatsNew_Title>
+  <RJW_WhatsNew_Fallback>找不到更新日誌。請參閱 changelog.txt 或下載頁面以獲取詳細資訊。</RJW_WhatsNew_Fallback>
+  <RJW_WhatsNew_NeverShow>不再顯示此訊息</RJW_WhatsNew_NeverShow>
+</LanguageData>

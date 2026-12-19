@@ -41,4 +41,6 @@
   <SC_Kinsey_MostlyHeterosexual>以異性性傾向為主，在極少的情況下會有同性性傾向</SC_Kinsey_MostlyHeterosexual>
   <SC_Kinsey_MostlyHomosexual>以同性性傾向為主，在極少的情況下會有異性性傾向</SC_Kinsey_MostlyHomosexual>
   <SC_Kinsey_Pansexual>泛性戀</SC_Kinsey_Pansexual>
+
+  <SC_StatUnavailable>統計資料不可用</SC_StatUnavailable>
 </LanguageData>

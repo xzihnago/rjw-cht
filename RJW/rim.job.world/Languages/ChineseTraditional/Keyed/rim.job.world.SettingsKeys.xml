@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <RJWSettingsCategory>RimJobWorld</RJWSettingsCategory>
+  <RJWSettingsSubtitle>預設為關閉。所有功能皆為選擇性啟用。請啟用你覺得舒適的選項。</RJWSettingsSubtitle>
   <!-- Settings-->
   <RJWSettingsMain>一般</RJWSettingsMain>
   <RJWSettingsMainTitle_General>一般</RJWSettingsMainTitle_General>
@@ -120,6 +121,9 @@
   <Rapee_MinVulnerability_animals_desc>脆弱度高於此值的動物將成為戀獸癖的強姦目標。\n點擊「查看關於這個物件的訊息 > 屬性」以查看脆弱度。\n\n有效範圍 0%-300%</Rapee_MinVulnerability_animals_desc>
 
   <RJW_ShowParts>RJW 部位顯示</RJW_ShowParts>
+  <RJW_ShowParts_desc>控制 RJW 添加的性特徵如何顯示。</RJW_ShowParts_desc>
+  <RJW_ShowParts_Preview_Part>預覽部位提示</RJW_ShowParts_Preview_Part>
+  <RJW_ShowParts_Preview_Hidden>（隱藏）</RJW_ShowParts_Preview_Hidden>
   <RJW_ShowParts_Extended>拓展</RJW_ShowParts_Extended>
   <RJW_ShowParts_Extended_desc>顯示有​​關部位的更多資訊（例如液體量）</RJW_ShowParts_Extended_desc>
   <RJW_ShowParts_Show>顯示</RJW_ShowParts_Show>
@@ -257,11 +261,31 @@
 
   <Hint_RMB_Meaning>提示：RMB 指的是「滑鼠右鍵」</Hint_RMB_Meaning>
 
+  <!-- What's New window -->
+  <DebugWhatsNew_name>最新消息視窗</DebugWhatsNew_name>
+  <DebugWhatsNew_desc>重置最新消息視窗，使其在下次再次顯示</DebugWhatsNew_desc>
+
   <!-- supported mods -->
-  <DebugSupportedMods_title>支援模組</DebugSupportedMods_title>
+  <DebugSupportedMods_title>已連結模組</DebugSupportedMods_title> <!-- Linked instead of Supported, since we do not want to imply full support -->
   <DebugSupportedMods_desc>RJW 內建特殊相容的其他模組</DebugSupportedMods_desc>
   <DebugSupportedModsDetected_name>檢測到</DebugSupportedModsDetected_name>
   <DebugSupportedModsNotDetected_name>未找到</DebugSupportedModsNotDetected_name>
+  <DebugSupportedMods_CombatExtended>Combat Extended</DebugSupportedMods_CombatExtended>
+  <DebugSupportedMods_CharacterEditor>Character Editor</DebugSupportedMods_CharacterEditor>
+  <DebugSupportedMods_DubsBadHygiene>Dubs Bad Hygiene</DebugSupportedMods_DubsBadHygiene>
+  <DebugSupportedMods_AlienFramework>Alien Framework</DebugSupportedMods_AlienFramework>
+  <DebugSupportedMods_RimPsycheSexuality>RimPsyche Sexuality</DebugSupportedMods_RimPsycheSexuality>
+  <DebugSupportedMods_Psychology>Psychology</DebugSupportedMods_Psychology>
+  <DebugSupportedMods_SYRIndividuality>[SYR] Individuality</DebugSupportedMods_SYRIndividuality>
+  <DebugSupportedMods_RJWEx>RJW Ex</DebugSupportedMods_RJWEx>
+  <DebugSupportedMods_Polyamory>Some Polyamory Mod</DebugSupportedMods_Polyamory>
+  <DebugSupportedMods_Polygamy>Some Polygamy Mod</DebugSupportedMods_Polygamy>
+  <DebugSupportedMods_RomanceDiversified>Romance Diversified</DebugSupportedMods_RomanceDiversified>
+  <DebugSupportedMods_RimworldOfMagic>Rimworld of Magic</DebugSupportedMods_RimworldOfMagic>
+  <DebugSupportedMods_NightmareIncarnation>Nightmare Incarnation</DebugSupportedMods_NightmareIncarnation>
+  <DebugSupportedMods_Consolidated>Consolidated</DebugSupportedMods_Consolidated>
+  <DebugSupportedMods_SimpleSlavery>SimpleSlavery</DebugSupportedMods_SimpleSlavery>
+  <DebugSupportedMods_Immortals>Immortals</DebugSupportedMods_Immortals>
 
 
   <!-- Pregnancy stuff-->
@@ -279,6 +303,7 @@
   <PregnantCoeffecientForHuman>人類懷孕機率</PregnantCoeffecientForHuman>
   <PregnantCoeffecientForHuman_desc>人類懷孕機率百分比。\n\n有效範圍：0-100%</PregnantCoeffecientForHuman_desc>
   <RJW_B_Pregnancy_Setting>獸交懷孕設定</RJW_B_Pregnancy_Setting>
+  <RJW_B_Pregnancy_Setting_desc>控制人型生物與動物間是否可能懷孕。</RJW_B_Pregnancy_Setting_desc>
   <BestialPregnancy_None>無</BestialPregnancy_None>
   <BestialPregnancy_Limited>受限制</BestialPregnancy_Limited>
   <BestialPregnancy_Unlimited>無限制</BestialPregnancy_Unlimited>
@@ -401,6 +426,7 @@
   <fisting_desc>肛門拳交的頻率（陰道拳交尚未實現）。需要一人有手。注意：此頻率會受其他因素影響，如肉穴是否可用、強姦、賣淫等。\n\n有效範圍： 1-300。\n預設值：30。</fisting_desc>
   <sixtynine>６９</sixtynine>
   <sixtynine_desc>６９頻率（互相口交）需要兩個人物都擁有生殖器。注意：此頻率會受其他因素影響，如肉穴是否可用、強姦、賣淫等。\n\n有效範圍：1-300。\n預設值：６９。</sixtynine_desc>
+  <SexFrequencyResetConfirm>確定要將所有性行為頻率重設為預設值嗎？</SexFrequencyResetConfirm>
   <FapEverywhere>隨時隨地自慰</FapEverywhere>
   <FapEverywhere_desc>人物會隨心所欲地自慰。</FapEverywhere_desc>
   <FapInBed>在床上自慰</FapInBed>
@@ -442,10 +468,15 @@
 
   <SexualitySpread1>性取向來源</SexualitySpread1>
   <SexualitySpread2>RJW 性取向傳播。\n這只用於性愛！\n對看法沒有影響</SexualitySpread2>
+  <SexualitySpreadRimJobWorldDropdown>RimJobWorld</SexualitySpreadRimJobWorldDropdown>
   <SexualitySpreadVanilla>[從原版匯入]</SexualitySpreadVanilla>
+  <SexualitySpreadVanillaDropdown>原版</SexualitySpreadVanillaDropdown>
   <SexualitySpreadPsychology>[從 Psychology 模組匯入]</SexualitySpreadPsychology>
+  <SexualitySpreadPsychologyDropdown>Psychology</SexualitySpreadPsychologyDropdown>
   <SexualitySpreadIndividuality>[從 [SYR]Individuality 模組匯入]</SexualitySpreadIndividuality>
+  <SexualitySpreadIndividualityDropdown>[SYR]Individuality</SexualitySpreadIndividualityDropdown>
   <SexualitySpreadRimpsyche>[從 Rimpsyche 模組匯入]</SexualitySpreadRimpsyche>
+  <SexualitySpreadRimpsycheDropdown>Rimpsyche</SexualitySpreadRimpsycheDropdown>
 
   <SexualityAsexual>無性戀：</SexualityAsexual>
   <SexualityPansexual>泛性戀：</SexualityPansexual>
@@ -461,4 +492,8 @@
 
   <SendTraitGainLetters>性癖特性通知</SendTraitGainLetters>
   <SendTraitGainLetters_desc>啟用當人物獲得性癖特性時接收通知。無論此設定如何，不重要的人物（例如商隊）都不會觸發通知。</SendTraitGainLetters_desc>
+
+  <RJWSettingsSearchNoResults>沒有符合目前搜尋條件的設定。</RJWSettingsSearchNoResults>
+  <RJWSettingsSearchHasHiddenMatch>有隱藏的符合項目</RJWSettingsSearchHasHiddenMatch>
+  <RJWSettingsSearchHasHiddenMatch_desc>包含因為此區段被停用而隱藏的符合選項。啟用此區段以顯示它們。</RJWSettingsSearchHasHiddenMatch_desc>
 </LanguageData>

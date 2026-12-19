@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RJW_SexDrive.headerTip><![CDATA[<color=yellow>性慾</color>衡量人物的性慾強度。]]></RJW_SexDrive.headerTip>
+  <RJW_Vulnerability.headerTip><![CDATA[<color=yellow>脆弱度</color>衡量人物在性方面的被動性。]]></RJW_Vulnerability.headerTip>
+  <RJW_SexSatisfaction.headerTip><![CDATA[<color=yellow>性滿足</color>衡量人物對性行為的滿意度。]]></RJW_SexSatisfaction.headerTip>
+  <RJW_WildnessAversion.headerTip><![CDATA[<color=yellow>野性厭惡</color>衡量人物在評估潛在伴侶時因動物或野人的野性而受到多大程度的阻礙。]]></RJW_WildnessAversion.headerTip>
+  <RJW_Fertility.headerTip><![CDATA[<color=yellow>生育力</color>衡量人物孕育後代的能力。]]></RJW_Fertility.headerTip>
+</LanguageData>
