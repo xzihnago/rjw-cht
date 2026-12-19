@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <Onahole_Mimic.label>模仿怪</Onahole_Mimic.label>
+  <Onahole_Mimic.lifeStages.mimlet.label>模仿怪幼體</Onahole_Mimic.lifeStages.mimlet.label>
+  <Onahole_Mimic.lifeStages.minic.label>模仿怪</Onahole_Mimic.lifeStages.minic.label>
 </LanguageData>

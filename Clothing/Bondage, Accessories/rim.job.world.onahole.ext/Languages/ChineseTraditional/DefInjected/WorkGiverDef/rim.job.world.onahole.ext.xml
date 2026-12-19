@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <Onahole_RepairMimicShell.label>修復模仿怪外殼</Onahole_RepairMimicShell.label>
+  <Onahole_RepairMimicShell.gerund>修復模仿怪外殼於</Onahole_RepairMimicShell.gerund>
+  <Onahole_RepairMimicShell.verb>修復模仿怪外殼於</Onahole_RepairMimicShell.verb>
+
   <RefillDrugInfuser.label>補充藥物注入器</RefillDrugInfuser.label>
   <RefillDrugInfuser.gerund>補充藥物於</RefillDrugInfuser.gerund>
   <RefillDrugInfuser.verb>補充藥物於</RefillDrugInfuser.verb>

@@ -3,8 +3,21 @@
   <AutoCapture.label>自動捕獲</AutoCapture.label>
   <AutoCapture.description>（除錯）提供觸發肉便器床自動捕獲的計時支援。</AutoCapture.description>
 
+  <Onahole_MimicBirthRecovery.label>模仿怪生產恢復</Onahole_MimicBirthRecovery.label>
+  <Onahole_MimicBirthRecovery.description>在生產模仿怪幼體後感到疲憊與疼痛。</Onahole_MimicBirthRecovery.description>
+  <Onahole_MimicGrowth.label>外殼重鑄</Onahole_MimicGrowth.label>
+  <Onahole_MimicGrowth.description>這隻模仿怪重鑄外殼的次數。重鑄 5 次後，模仿怪會成熟；成熟的模仿怪需要與當前外殼不同的材料。</Onahole_MimicGrowth.description>
+  <Onahole_MimicKnockdown.label>模仿怪擊倒</Onahole_MimicKnockdown.label>
+  <Onahole_MimicKnockdown.description>被模仿怪的觸手擊倒。</Onahole_MimicKnockdown.description>
+  <Onahole_MimicReforgeFatigue.label>重鑄疲勞</Onahole_MimicReforgeFatigue.label>
+  <Onahole_MimicReforgeFatigue.description>因重鑄外殼而感到疲憊。待疲勞消退後才能進行下一次重鑄；任何能消除疲勞的治療都會清除等待時間。</Onahole_MimicReforgeFatigue.description>
+  <Onahole_MimicSeed.label>模仿怪種子</Onahole_MimicSeed.label>
+  <Onahole_MimicSeed.description>模仿怪的種子，在宿主體內生長。每當宿主達到高潮時，無論伴侶是誰，種子都會生長，完全成熟後會誕生一隻模仿怪幼體。如果其母體模仿怪在幼體出生前死亡，種子就會枯萎。</Onahole_MimicSeed.description>
+  <Onahole_MimicShellMaterial.label>外殼材料</Onahole_MimicShellMaterial.label>
+  <Onahole_MimicShellMaterial.description>這隻模仿怪的外殼是由什麼材料製成的。</Onahole_MimicShellMaterial.description>
+
   <OnaholeAphrodisiac.label>春藥</OnaholeAphrodisiac.label>
-  <OnaholeAphrodisiac.description>在強效催情劑的作用下，性慾大為增強。</OnaholeAphrodisiac.description>
+  <OnaholeAphrodisiac.description>在強效催情藥的作用下，性慾大為增強。</OnaholeAphrodisiac.description>
   <OnaholeAphrodisiac.stages.fading.label>消退</OnaholeAphrodisiac.stages.fading.label>
   <OnaholeAphrodisiac.stages.minor.label>輕微</OnaholeAphrodisiac.stages.minor.label>
   <OnaholeAphrodisiac.stages.moderate.label>中等</OnaholeAphrodisiac.stages.moderate.label>

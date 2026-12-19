@@ -29,7 +29,7 @@ RJW 與部分附加模組的中文化。<br />
 | Clothing                                                                                              | 版本                   | 備註 |
 | ----------------------------------------------------------------------------------------------------- | ---------------------- | ---- |
 | Bondage, Accessories                                                                                  |                        |      |
-| `1.6` [RimJobWorld - Onahole Extension](https://gitgud.io/splicing3089/rimjobworld-onahole-extension) | `429813c` `2026-07-28` | 完整 |
+| `1.7` [RimJobWorld - Onahole Extension](https://gitgud.io/splicing3089/rimjobworld-onahole-extension) | `870a129` `2026-12-10` | 完整 |
 | `1.6` [RimJobWorld - Extension](https://gitgud.io/Nalzurin/rjw-extension)                             | `ceb5b4a` `2026-07-19` | 完整 |
 
 | DLC Support                                                                             | 版本                   | 備註                         |

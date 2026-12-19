@@ -2,33 +2,37 @@
 <LanguageData>
   <RJW_Onahole>RJW 肉便器</RJW_Onahole>
   <RJW_Onahole_Settings>肉便器</RJW_Onahole_Settings>
+  <!-- Loading-bar captions for QueueLongEvent; without these the bar shows the raw key. -->
+  <RJW_Onahole_LongEvent>初始化 RJW 肉便器…</RJW_Onahole_LongEvent>
+  <RJW_Onahole_Cumpilation_LongEvent>正在套用 RJW 肉便器 Cumpilation 補丁…</RJW_Onahole_Cumpilation_LongEvent>
+  <RJW_Onahole_RJW_Menstruation_LongEvent>正在套用 RJW 肉便器 Menstruation 補丁…</RJW_Onahole_RJW_Menstruation_LongEvent>
   <RJW_Onahole_Free>免費</RJW_Onahole_Free>
   <RJW_Onahole_CustomTransforms>自訂紋理偏移</RJW_Onahole_CustomTransforms>
-  <RJW_Onahole_ForGuestUse_Desc>允許訪客使用肉便器，若價格不為 0，訪客將付費使用。</RJW_Onahole_ForGuestUse_Desc>
+  <RJW_Onahole_ForGuestUse_Desc>允許訪客使用肉便器。若價格不為 0，訪客將付費使用。</RJW_Onahole_ForGuestUse_Desc>
   <RJW_Onahole_ForHumanUse_Desc>允許人型人物使用肉便器。涵蓋所有人型種族，包括模組人物。</RJW_Onahole_ForHumanUse_Desc>
-  <RJW_Onahole_ForAnimalUse_Desc>允許動物使用肉便器，此設定將覆蓋 RJW 設定</RJW_Onahole_ForAnimalUse_Desc>
-  <RJW_Onahole_ForInsectUse_Desc>允許昆蟲使用肉便器，此設定將覆蓋 RJW 設定</RJW_Onahole_ForInsectUse_Desc>
-  <RJW_Onahole_ForMechanoidUse_Desc>允許機械族使用肉便器。若因殖民地機械族而懷孕，寶寶將自動被駭入</RJW_Onahole_ForMechanoidUse_Desc>
-  <RJW_Onahole_GenitalElectrodes_Desc>在生殖器區域貼上電極\n關閉：僅外觀\n刺激：少量快感\n疼痛：大量快感，伴隨強烈疼痛阻止睡眠\n灼燒：少量快感，伴隨對生殖器的直接傷害，可能導致流產</RJW_Onahole_GenitalElectrodes_Desc>
-  <RJW_Onahole_BreastElectrodes_Desc>在乳房貼上電極，加速泌乳\n關閉：僅外觀\n刺激：小幅提升\n疼痛：中度提升，伴隨強烈疼痛阻止睡眠\n灼燒：大幅提升，伴隨對乳房的直接傷害</RJW_Onahole_BreastElectrodes_Desc>
-  <RJW_Onahole_SexMachine_Desc>將飛機杯安裝到陰莖上</RJW_Onahole_SexMachine_Desc>
-  <RJW_Onahole_VaginalSexMachine_Desc>將陰道炮機安裝到肉便器上</RJW_Onahole_VaginalSexMachine_Desc>
-  <RJW_Onahole_AnalSexMachine_Desc>將肛門炮機安裝到肉便器上</RJW_Onahole_AnalSexMachine_Desc>
-  <RJW_Onahole_MilkingMachine_Desc>將擠乳機安裝到肉便器上，較高的速度設定會對乳房造成更多疼痛</RJW_Onahole_MilkingMachine_Desc>
+  <RJW_Onahole_ForAnimalUse_Desc>允許動物使用肉便器。此設定將覆蓋 RJW 設定。</RJW_Onahole_ForAnimalUse_Desc>
+  <RJW_Onahole_ForInsectUse_Desc>允許昆蟲使用肉便器。此設定將覆蓋 RJW 設定。</RJW_Onahole_ForInsectUse_Desc>
+  <RJW_Onahole_ForMechanoidUse_Desc>允許機械族使用肉便器。若因殖民地機械族而懷孕，寶寶會被自動駭入。</RJW_Onahole_ForMechanoidUse_Desc>
+  <RJW_Onahole_GenitalElectrodes_Desc>在生殖器貼上電極。\n關閉：僅外觀。\n刺激：少量快感。\n疼痛：大量快感，伴隨強烈疼痛阻止睡眠。\n灼燒：少量快感，伴隨對生殖器的直接傷害，可能導致流產。</RJW_Onahole_GenitalElectrodes_Desc>
+  <RJW_Onahole_BreastElectrodes_Desc>在乳房貼上電極，加速泌乳。\n關閉：僅外觀。\n刺激：小幅提升。\n疼痛：中度提升，伴隨強烈疼痛阻止睡眠。\n灼燒：大幅提升，伴隨對乳房的直接傷害。</RJW_Onahole_BreastElectrodes_Desc>
+  <RJW_Onahole_SexMachine_Desc>將飛機杯安裝到陰莖上。</RJW_Onahole_SexMachine_Desc>
+  <RJW_Onahole_VaginalSexMachine_Desc>將陰道炮機安裝到肉便器上。</RJW_Onahole_VaginalSexMachine_Desc>
+  <RJW_Onahole_AnalSexMachine_Desc>將肛門炮機安裝到肉便器上。</RJW_Onahole_AnalSexMachine_Desc>
+  <RJW_Onahole_MilkingMachine_Desc>將擠乳機安裝到肉便器上。較高的速度設定會對乳房造成更多疼痛。</RJW_Onahole_MilkingMachine_Desc>
   <RJW_Onahole_CumCollector>精液收集器</RJW_Onahole_CumCollector>
-  <RJW_Onahole_CumCollector_Desc>從肉便器收集精液</RJW_Onahole_CumCollector_Desc>
-  <RJW_Onahole_AutoFeeder_Desc>自動使用指定的食物和液體餵食肉便器</RJW_Onahole_AutoFeeder_Desc>
+  <RJW_Onahole_CumCollector_Desc>從肉便器收集精液。</RJW_Onahole_CumCollector_Desc>
+  <RJW_Onahole_AutoFeeder_Desc>自動使用指定的食物和液體餵食肉便器。</RJW_Onahole_AutoFeeder_Desc>
   <RJW_Onahole_DrugInfuser>藥物注入器</RJW_Onahole_DrugInfuser>
-  <RJW_Onahole_DrugInfuser_Desc>自動使用儲存的藥物來滿足肉便器的藥物需求或維持藥物效果</RJW_Onahole_DrugInfuser_Desc>
+  <RJW_Onahole_DrugInfuser_Desc>自動使用儲存的藥物來滿足肉便器的藥物需求或維持藥物效果。</RJW_Onahole_DrugInfuser_Desc>
   <RJW_Onahole_AllowAutoRefill>允許自動填充</RJW_Onahole_AllowAutoRefill>
   <RJW_Onahole_SetTargetLevel>設定填充目標量</RJW_Onahole_SetTargetLevel>
   <RJW_Onahole_EditTransform>編輯偏移</RJW_Onahole_EditTransform>
-  <RJW_Onahole_EditTransform_Desc>編輯特定紋理的偏移，用於修正錯位的紋理</RJW_Onahole_EditTransform_Desc>
+  <RJW_Onahole_EditTransform_Desc>編輯特定紋理的偏移；用於修正錯位的紋理。</RJW_Onahole_EditTransform_Desc>
   <RJW_Onahole_DesignateColonyUsers>指定殖民者</RJW_Onahole_DesignateColonyUsers>
   <RJW_Onahole_DesignateColonyUsers_Desc>指定哪些殖民者可以使用肉便器，若未指定則所有人皆可使用</RJW_Onahole_DesignateColonyUsers_Desc>
   <RJW_Onahole_Unbind>解除束縛</RJW_Onahole_Unbind>
   <RJW_Onahole_Bind>束縛</RJW_Onahole_Bind>
-  <RJW_Onahole_HaulCoolDownTicks>肉便器建築收穫冷卻時間（Tick）</RJW_Onahole_HaulCoolDownTicks>
+  <RJW_Onahole_HaulCoolDownTicks>肉便器收穫冷卻時間（Tick）</RJW_Onahole_HaulCoolDownTicks>
   <RJW_Onahole_MaxFluidStorage>最大液體儲存量（毫升）</RJW_Onahole_MaxFluidStorage>
   <RJW_Onahole_AppraiseMultiplier>肉便器評價倍率</RJW_Onahole_AppraiseMultiplier>
   <RJW_Onahole_AppraiseOffset>肉便器評價偏移量</RJW_Onahole_AppraiseOffset>
@@ -51,18 +55,26 @@
   <RJW_Onahole_OnaholeBedStorage>儲存</RJW_Onahole_OnaholeBedStorage>
   <RJW_Onahole_StripOnBind>束縛時脫光肉便器</RJW_Onahole_StripOnBind>
   <RJW_Onahole_UseReduceResistance>使用肉便器時降低反抗</RJW_Onahole_UseReduceResistance>
-  <RJW_Onahole_OrgasmReduceWill>高潮時降低意志</RJW_Onahole_OrgasmReduceWill>
-  <RJW_Onahole_OrgasmReduceCertainty>高潮時降低感悟</RJW_Onahole_OrgasmReduceCertainty>
+  <RJW_Onahole_OrgasmReduceWill>俘虜高潮時降低意志</RJW_Onahole_OrgasmReduceWill>
+  <RJW_Onahole_OrgasmReduceCertainty>高潮時降低理念感悟</RJW_Onahole_OrgasmReduceCertainty>
   <RJW_Onahole_MachineBlocksParts>機器阻擋部位進行性行為</RJW_Onahole_MachineBlocksParts>
+  <RJW_Onahole_AlwaysRapeOnBound>右鍵點擊時總是強姦被束縛的肉便器</RJW_Onahole_AlwaysRapeOnBound>
+  <RJW_Onahole_AlwaysRapeOnBound_Desc>全域模組設定，不會隨遊戲存檔保存。\n開啟：每次右鍵點擊被束縛的肉便器都會被記錄為強姦。\n關閉：只有標記為強姦的互動才會被記錄。</RJW_Onahole_AlwaysRapeOnBound_Desc>
   <RJW_Onahole_ShowCrossSections>顯示橫截面</RJW_Onahole_ShowCrossSections>
   <RJW_Onahole_ShowExtraGraphics>顯示額外圖形</RJW_Onahole_ShowExtraGraphics>
+  <RJW_Onahole_ShowExtraGraphics_Desc>在被束縛的人物上繪製的覆蓋層：機器、電極與餵食器。關閉此選項也會隱藏束縛物（束縛、綁帶）。</RJW_Onahole_ShowExtraGraphics_Desc>
+  <RJW_Onahole_SilverPerGoodwill>每點友好度所需的額外白銀</RJW_Onahole_SilverPerGoodwill>
+  <RJW_Onahole_SilverPerGoodwill_Desc>願意支付超過床位價格的客人，每多出這麼多白銀，就會為其派系增加一點友好度。</RJW_Onahole_SilverPerGoodwill_Desc>
+  <RJW_Onahole_PricePerUse>每次使用的價格</RJW_Onahole_PricePerUse>
+  <RJW_Onahole_ReasonLordNotAssaulting>領主目前沒有積極進攻</RJW_Onahole_ReasonLordNotAssaulting>
+  <RJW_Onahole_ReasonBuildingUnusable>此建築無法使用</RJW_Onahole_ReasonBuildingUnusable>
   <RJW_Onahole_Show>顯示</RJW_Onahole_Show>
   <RJW_Onahole_SetRestriction>允許/禁止使用肉便器</RJW_Onahole_SetRestriction>
   <RJW_Onahole_Feed>餵食肉便器</RJW_Onahole_Feed>
   <RJW_Onahole_AutoConvert>轉換為物品並儲存</RJW_Onahole_AutoConvert>
   <RJW_Onahole_Destroy>銷毀</RJW_Onahole_Destroy>
   <RJW_Onahole_NoConvertibleItem>無可轉換物品</RJW_Onahole_NoConvertibleItem>
-  <RJW_Onahole_AutoCapture_Desc>自動捕捉周圍敵人並束縛他們</RJW_Onahole_AutoCapture_Desc>
+  <RJW_Onahole_AutoCapture_Desc>自動捕捉周圍敵人並束縛他們。</RJW_Onahole_AutoCapture_Desc>
   <RJW_Onahole_NoOtherRaces>無其他種族</RJW_Onahole_NoOtherRaces>
   <!-- Enums -->
   <RJW_Onahole_Factionless>無派系</RJW_Onahole_Factionless>
@@ -70,44 +82,87 @@
   <!-- Messages -->
   <RJW_Onahole_QuitRaiding>{0}的{1}使用了肉便器{2}後筋疲力盡，無法繼續突襲並決定離開</RJW_Onahole_QuitRaiding>
   <RJW_Onahole_GoodwillGained>獲得友好度</RJW_Onahole_GoodwillGained>
-  <RJW_Onahole_NotOnAssignedList>{0}不在指定使用列表中，且該列表不為空。</RJW_Onahole_NotOnAssignedList>
+  <RJW_Onahole_NotOnAssignedList>{0}不在指定使用者列表中，且該列表不為空。</RJW_Onahole_NotOnAssignedList>
   <!-- Defeat -->
   <RJW_Onahole_Defeat>戰敗</RJW_Onahole_Defeat>
   <RJW_Onahole_DontDefeatMode>無戰敗效果</RJW_Onahole_DontDefeatMode>
-  <RJW_Onahole_DontDefeatMode_Desc>如果你不想看到殖民者被睡走，可以透過啟動此選項，僅在據點中安裝肉便器房間。</RJW_Onahole_DontDefeatMode_Desc>
+  <RJW_Onahole_DontDefeatMode_Desc>如果你不想看到殖民者被睡走，啟用此選項，僅在據點中安裝肉便器房間。</RJW_Onahole_DontDefeatMode_Desc>
   <RJW_Onahole_CarryToBed>搬到床上</RJW_Onahole_CarryToBed>
   <RJW_Onahole_CarryToBed_Desc>如果肉便器不足，敵人會將殖民者搬到據點中的床上。</RJW_Onahole_CarryToBed_Desc>
-  <RJW_Onahole_CarryToBedOnly>僅搬到床上</RJW_Onahole_CarryToBedOnly>
-  <RJW_Onahole_CarryToBedOnly_Desc>如果你因為某種原因只想將居民運送到床上，請啟用此選項。</RJW_Onahole_CarryToBedOnly_Desc>
-  <RJW_Onahole_InfinityDefeat>無限戰敗</RJW_Onahole_InfinityDefeat>
-  <RJW_Onahole_InfinityDefeat_Desc>移除戰敗效果的時間限制。\n\n（注意：直到所有殖民者死亡才會停止）</RJW_Onahole_InfinityDefeat_Desc>
-  <RJW_Onahole_DefeatTick>戰敗效果時間（Tick）</RJW_Onahole_DefeatTick>
-  <RJW_Onahole_DefeatTick_Desc>設定戰敗效果的時間限制。</RJW_Onahole_DefeatTick_Desc>
-  <RJW_Onahole_KidnappedColonistFound_Desc>{PAWN_nameDef}，很久以前被綁架並被認定已失蹤，如今在這個地方被發現——被固定成一個肉便器，成了這裡的家具之一。經歷了這麼長時間，{PAWN_pronoun}仍然活著，儘管囚禁明顯留下了痕跡。是否發起營救，或是任由{PAWN_objective}遭受這樣的命運，由你來決定。</RJW_Onahole_KidnappedColonistFound_Desc>
+  <RJW_Onahole_CarryToBedOnly>僅搬到肉便器</RJW_Onahole_CarryToBedOnly>
+  <RJW_Onahole_CarryToBedOnly_Desc>只將居民運送到肉便器，不會帶到普通的床上。</RJW_Onahole_CarryToBedOnly_Desc>
+  <RJW_Onahole_KidnappedColonistFound_Desc>{PAWN_nameDef}，很久以前被綁架，被認為已經失踪，如今卻出現在這裡——被固定成一個肉便器，成了家具之一。經歷了這麼長時間，{PAWN_pronoun}仍然活著，儘管囚禁顯然留下了痕跡。是否發起營救，或是任由{PAWN_objective}遭受這樣的命運，由你來決定。</RJW_Onahole_KidnappedColonistFound_Desc>
   <!-- Brothel Colony -->
   <RJW_Onahole_BrothelColony>妓院殖民地</RJW_Onahole_BrothelColony>
   <RJW_Onahole_UseBrothelPrice>使用妓院價格作為肉便器價格</RJW_Onahole_UseBrothelPrice>
   <RJW_Onahole_OverrideBedScore>覆蓋床鋪評分</RJW_Onahole_OverrideBedScore>
   <RJW_Onahole_BedScore>床鋪評分</RJW_Onahole_BedScore>
+  <RJW_Onahole_WhorePriceFactor>賣淫價格倍率：{0}</RJW_Onahole_WhorePriceFactor>
   <RJW_Onahole_PayGoodwill>以友好度支付</RJW_Onahole_PayGoodwill>
   <RJW_Onahole_FinalPrice>最終價格</RJW_Onahole_FinalPrice>
   <!-- DBH -->
   <RJW_Onahole_Shower>洗澡</RJW_Onahole_Shower>
-  <RJW_Onahole_Shower_Desc>自動在需要時給肉便器洗澡</RJW_Onahole_Shower_Desc>
+  <RJW_Onahole_Shower_Desc>自動在需要時給肉便器洗澡。</RJW_Onahole_Shower_Desc>
   <!-- Mimic -->
   <RJW_Onahole_MorphToBuilding>變形</RJW_Onahole_MorphToBuilding>
   <RJW_Onahole_MorphToBuilding_Desc>化身為誘人的陷阱。毫無防備的獵物被吸引前來查看，最終會發現自己被困住並遭束縛。</RJW_Onahole_MorphToBuilding_Desc>
   <RJW_Onahole_MorphedToBuildingDueToDamage_MSG>{0}本能地變化出堅硬的外殼以求在襲擊中生存。</RJW_Onahole_MorphedToBuildingDueToDamage_MSG>
   <RJW_Onahole_ExitBuildingForm>結束變形</RJW_Onahole_ExitBuildingForm>
   <RJW_Onahole_ExitBuildingForm_Desc>恢復為移動型態。</RJW_Onahole_ExitBuildingForm_Desc>
-  <RJW_Onahole_ExitBuildingFormNeedsBodyFluid>這個生物需要食物來療傷並褪去保護殼。</RJW_Onahole_ExitBuildingFormNeedsBodyFluid>
-  <RJW_Onahole_ExitBuildingFormDueToDamage_MSG>{0}的保護殼在攻擊下破碎，被迫恢復到自然狀態。</RJW_Onahole_ExitBuildingFormDueToDamage_MSG>
   <RJW_Onahole_StrangeChest>奇怪的箱子</RJW_Onahole_StrangeChest>
-  <RJW_Onahole_StrangeChest_Desc>一個擺放位置很奇怪的容器，感覺很不協調。總覺得哪裡不對勁…或許最好還是別動它？</RJW_Onahole_StrangeChest_Desc>
+  <RJW_Onahole_StrangeChest_Desc>一個看起來格格不入的容器。總覺得哪裡不對勁…或許最好還是別動它？</RJW_Onahole_StrangeChest_Desc>
   <RJW_Onahole_MimicTamed>馴服模仿怪</RJW_Onahole_MimicTamed>
-  <RJW_Onahole_MimicTamed_Desc>這種神秘生物{0}以體液為生。經過漫長的沉睡後，它甦醒過來，{1}給予了它期盼已久的體液，並建立了聯繫。</RJW_Onahole_MimicTamed_Desc>
+  <RJW_Onahole_MimicTamed_Desc>這個奇異生物，{0}，以體液為生。經過漫長的沉睡，它甦醒過來，並將最終給予它渴望已久的體液的{1}奉為主人。</RJW_Onahole_MimicTamed_Desc>
   <RJW_Onahole_CaptiveDissolving>{PAWN_labelShort}正在被溶解。</RJW_Onahole_CaptiveDissolving>
   <RJW_Onahole_CaptiveDissolved>{PAWN_labelShort}已徹底溶解，不留任何痕跡。</RJW_Onahole_CaptiveDissolved>
   <RJW_Onahole_ToggleWeebForm>切換型態</RJW_Onahole_ToggleWeebForm>
   <RJW_Onahole_ToggleWeebForm_Desc>在不同型態之間切換。</RJW_Onahole_ToggleWeebForm_Desc>
+  <RJW_Onahole_ReforgeShell>使用{0}（x{1}）重鑄外殼</RJW_Onahole_ReforgeShell>
+  <RJW_Onahole_MimicReforgeGizmo>重鑄外殼</RJW_Onahole_MimicReforgeGizmo>
+  <RJW_Onahole_MimicReforgeGizmo_Desc>選擇一堆木材、石材或金屬（至少 {0}）來鍛造一個新的外殼。模仿怪會走過去並將其轉化為一個滿生命值的外殼，留下舊的作為廢料。幼體模仿怪會以這種方式鍛造它的第一個外殼。\n\n每天一次。重鑄 {1} 次會使幼體模仿怪成長為模仿怪；之後它只能重鑄成不同的材料。</RJW_Onahole_MimicReforgeGizmo_Desc>
+  <RJW_Onahole_RepairShell>使用{0}（x{1}）修復外殼</RJW_Onahole_RepairShell>
+  <RJW_Onahole_ShellOption>{0}（{1}）</RJW_Onahole_ShellOption>
+  <RJW_Onahole_RepairUnderThreat>附近有敵人</RJW_Onahole_RepairUnderThreat>
+  <RJW_Onahole_MimicCaptureCooldown>觸手恢復中：{0}</RJW_Onahole_MimicCaptureCooldown>
+  <RJW_Onahole_MimicFluidStarved>未進食：數日未攝取體液，因此不會產生黃金。</RJW_Onahole_MimicFluidStarved>
+  <RJW_Onahole_ReforgeAlreadyThis>已經是這種材料（成長的模仿怪必須重鑄成新的材料）</RJW_Onahole_ReforgeAlreadyThis>
+  <RJW_Onahole_ShellUnavailable>模仿怪不可用</RJW_Onahole_ShellUnavailable>
+  <RJW_Onahole_ShellUndamaged>外殼未受損</RJW_Onahole_ShellUndamaged>
+  <RJW_Onahole_MimicShellGizmo>{0}的外殼</RJW_Onahole_MimicShellGizmo>
+  <RJW_Onahole_MimicChestHitPoints>{0}的外殼：{1}</RJW_Onahole_MimicChestHitPoints>
+  <RJW_Onahole_MimicShellGizmo_Desc>外殼生命值：{0}。低於 {1}% 時，模仿怪會退回箱內，直到 {2}% 才能再次離開。\n\n外殼永遠不會自行癒合。它在箱型形態下吸收的體液會修復它，而使用自身材料修復或重鑄則會完全恢復。\n\n拖動滑桿以設定自動修復的時機（當自動修復開啟時）。</RJW_Onahole_MimicShellGizmo_Desc>
+  <RJW_Onahole_AutoRepair_Desc>自動修復：{2}\n\n當外殼低於 {1}% 時，模仿怪會從最近的可用 {0} 堆中修復它；在箱型形態下，殖民者會帶來 {0} 並修復它。修復所需的材料與損壞程度成正比，沒有冷卻時間，也不計入成熟度。當附近有敵人或被敵人鎖定時，模仿怪不會自行修復。</RJW_Onahole_AutoRepair_Desc>
+  <RJW_Onahole_ShellNeeds>需要{0} x{1}</RJW_Onahole_ShellNeeds>
+  <RJW_Onahole_ReforgeCooldown>準備於 {0}</RJW_Onahole_ReforgeCooldown>
+  <RJW_Onahole_ReforgeNeedsSpawned>模仿怪在箱內</RJW_Onahole_ReforgeNeedsSpawned>
+  <RJW_Onahole_ShellForbidden>禁止</RJW_Onahole_ShellForbidden>
+  <RJW_Onahole_ShellReserved>已保留</RJW_Onahole_ShellReserved>
+  <RJW_Onahole_MimicMatured>{0}已成熟為模仿怪</RJW_Onahole_MimicMatured>
+  <RJW_Onahole_MimicSeedImplanted>{1}已在{0}體內植入種子</RJW_Onahole_MimicSeedImplanted>
+  <RJW_Onahole_MimicSeedWithered>{0}體內的模仿怪種子已枯萎</RJW_Onahole_MimicSeedWithered>
+  <RJW_Onahole_MimicBorn>幼體模仿怪誕生</RJW_Onahole_MimicBorn>
+  <RJW_Onahole_MimicBorn_Desc>{0}已生下一隻幼體模仿怪。它沒有外殼：選中它並右鍵點擊一堆木材、石頭或金屬來鍛造一個。它天生順從，因此你可以為它指定一位主人。</RJW_Onahole_MimicBorn_Desc>
+  <RJW_Onahole_MimicShellForged>{0}鍛造了它的第一個外殼並成長為一隻模仿怪</RJW_Onahole_MimicShellForged>
+  <RJW_Onahole_MimicShellDestroyed>{0}的外殼被摧毀；它已縮回成一隻幼體模仿怪</RJW_Onahole_MimicShellDestroyed>
+  <RJW_Onahole_MimicNeedsShell>幼體模仿怪需要外殼</RJW_Onahole_MimicNeedsShell>
+  <RJW_Onahole_MimicNeedsShell_Desc>這些幼體模仿怪沒有外殼，無法保護自己：\n\n{0}\n\n選中其中一個，然後右鍵點擊至少 {1} 的木材、石頭或金屬堆，並選擇「重鑄外殼」。該材料將成為它的第一個外殼。</RJW_Onahole_MimicNeedsShell_Desc>
+  <RJW_Onahole_MimicStranded>模仿怪被困在受損的外殼中</RJW_Onahole_MimicStranded>
+  <RJW_Onahole_MimicStranded_Desc>這些模仿怪躲在一個受損嚴重到無法離開的箱子裡（外殼低於 {1}%）：\n\n{0}\n\n吸收的液體可以修復外殼，殖民者也可以從一堆相同材料中修復它。否則，使用箱子的「放棄外殼」按鈕，或將它們帶上商隊或運輸艙；無論哪種方式，都會留下幼體模仿怪。</RJW_Onahole_MimicStranded_Desc>
+  <RJW_Onahole_AbandonShellConfirm>離開意味著放棄受損的外殼並退化為幼體模仿怪。受影響者：{0}。是否繼續？</RJW_Onahole_AbandonShellConfirm>
+  <RJW_Onahole_MimicLeftBehind>模仿怪被留下</RJW_Onahole_MimicLeftBehind>
+  <RJW_Onahole_MimicLeftBehind_Desc>{0}在地圖關閉時留在了它的箱子裡。它脫掉外殼以求生存；幼體模仿怪在殖民地之外繼續生活，並可能會回來。</RJW_Onahole_MimicLeftBehind_Desc>
+  <RJW_Onahole_AbandonShell>放棄外殼</RJW_Onahole_AbandonShell>
+  <RJW_Onahole_AbandonShell_Desc>外殼受損嚴重，無法離開箱子形態。將其留在後面，並以幼體模仿怪的身份爬出；外殼將會丟失。</RJW_Onahole_AbandonShell_Desc>
+  <RJW_Onahole_AbandonShellGizmoConfirm>{0}將會留下受損的外殼並退化為幼體模仿怪。外殼將會丟失。是否繼續？</RJW_Onahole_AbandonShellGizmoConfirm>
+  <RJW_Onahole_MoodBound>被綁在{0}中作為家具</RJW_Onahole_MoodBound>
+  <RJW_Onahole_MoodBoundMaso>在{0}中被綁得太鬆</RJW_Onahole_MoodBoundMaso>
+  <RJW_Onahole_MoodBoundMimic>被下藥並綁在{0}中</RJW_Onahole_MoodBoundMimic>
+  <RJW_Onahole_MoodBoundMimicMaso>在{0}中被綁住並填滿</RJW_Onahole_MoodBoundMimicMaso>
+  <RJW_Onahole_MoodBoundPsycho>在{0}中被綁住，工作堆積如山</RJW_Onahole_MoodBoundPsycho>
+  <RJW_Onahole_MoodBoundDesc>我被綁在{0}中，任人使用。只是一件家具。我感到非常羞辱。</RJW_Onahole_MoodBoundDesc>
+  <RJW_Onahole_MoodBoundMasoDesc>{0}束縛著我，但這些綁帶太鬆了。還沒有人碰過我…來吧，使用我！</RJW_Onahole_MoodBoundMasoDesc>
+  <RJW_Onahole_MoodBoundMimicDesc>模仿怪的催情藥讓我的頭腦一片混亂。我在{0}中流著口水，任人使用。我甚至不會想著反抗。</RJW_Onahole_MoodBoundMimicDesc>
+  <RJW_Onahole_MoodBoundMimicMasoDesc>催情藥讓我在{0}中被綁住的感覺如此美好。我還在因為上一位訪客而感到滿足…來吧，下一位。</RJW_Onahole_MoodBoundMimicMasoDesc>
+  <RJW_Onahole_MoodBoundPsychoDesc>陌生人在{0}中使用我，然後離開。誰在乎？我的工作堆積如山。</RJW_Onahole_MoodBoundPsychoDesc>
+  <RJW_Onahole_OnaholeDevice>肉便器</RJW_Onahole_OnaholeDevice>
 </LanguageData>

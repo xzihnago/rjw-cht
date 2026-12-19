@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <Mimic_Mouth.label>嘴</Mimic_Mouth.label>
+  <Mimic_Mouth.description>並非真正的嘴：這是一個模仿者從自身肉體變形而成的洞，位於其身體較高處，柔軟且肉質，與其腹部的洞相似。</Mimic_Mouth.description>
   <Mimic_Shell.label>外殼</Mimic_Shell.label>
   <Onahole_Tentacle.label>觸手</Onahole_Tentacle.label>
 </LanguageData>

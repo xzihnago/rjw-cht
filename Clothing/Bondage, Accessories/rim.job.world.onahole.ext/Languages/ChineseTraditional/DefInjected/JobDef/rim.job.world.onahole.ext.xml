@@ -3,6 +3,9 @@
   <BeOnahole.reportString>成為肉便器</BeOnahole.reportString>
   <BindOnahole.reportString>束縛TargetA</BindOnahole.reportString>
   <MorphToBuilding.reportString>變成建築物</MorphToBuilding.reportString>
+  <Onahole_ReforgeShell.reportString>使用TargetA重鑄外殼</Onahole_ReforgeShell.reportString>
+  <Onahole_RepairMimicShell.reportString>修復TargetA的外殼</Onahole_RepairMimicShell.reportString>
+  <Onahole_RepairShell.reportString>使用TargetA修復外殼</Onahole_RepairShell.reportString>
   <RefillDrugInfuser.reportString>補充TargetA</RefillDrugInfuser.reportString>
   <RefillFeederFood.reportString>補充TargetA的自動餵食器</RefillFeederFood.reportString>
   <UnbindOnahole.reportString>釋放肉便器</UnbindOnahole.reportString>

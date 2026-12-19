@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Onahole_MimicHole.label>模仿怪孔洞</Onahole_MimicHole.label>
+  <Onahole_MimicHole.labelNoun>一個模仿怪孔洞</Onahole_MimicHole.labelNoun>
+  <Onahole_MimicHole.description>一個柔軟、肉質的孔洞，位於模仿怪的腹部，周圍環繞著細小的倒刺。</Onahole_MimicHole.description>
+  <Onahole_MimicHole.stages.0.label>過窄</Onahole_MimicHole.stages.0.label>
+  <Onahole_MimicHole.stages.1.label>緊</Onahole_MimicHole.stages.1.label>
+  <Onahole_MimicHole.stages.2.label>普通</Onahole_MimicHole.stages.2.label>
+  <Onahole_MimicHole.stages.3.label>鬆</Onahole_MimicHole.stages.3.label>
+  <Onahole_MimicHole.stages.4.label>過鬆</Onahole_MimicHole.stages.4.label>
+  <Onahole_MimicHole.stages.5.label>深淵</Onahole_MimicHole.stages.5.label>
+
+  <Onahole_MimicOvipositor.label>模仿怪產卵器</Onahole_MimicOvipositor.label>
+  <Onahole_MimicOvipositor.labelNoun>一個模仿怪產卵器</Onahole_MimicOvipositor.labelNoun>
+  <Onahole_MimicOvipositor.description>一個肉質的產卵器，能穿透任何孔洞以植入模仿怪的種子。它只繁殖模仿怪：不會產卵，也不會造成普通懷孕，因此它給伴侶的唯一後代就是一隻模仿怪幼體。</Onahole_MimicOvipositor.description>
+  <Onahole_MimicOvipositor.stages.0.label>過窄</Onahole_MimicOvipositor.stages.0.label>
+  <Onahole_MimicOvipositor.stages.1.label>緊</Onahole_MimicOvipositor.stages.1.label>
+  <Onahole_MimicOvipositor.stages.2.label>普通</Onahole_MimicOvipositor.stages.2.label>
+  <Onahole_MimicOvipositor.stages.3.label>鬆</Onahole_MimicOvipositor.stages.3.label>
+  <Onahole_MimicOvipositor.stages.4.label>過鬆</Onahole_MimicOvipositor.stages.4.label>
+  <Onahole_MimicOvipositor.stages.5.label>深淵</Onahole_MimicOvipositor.stages.5.label>
+</LanguageData>
