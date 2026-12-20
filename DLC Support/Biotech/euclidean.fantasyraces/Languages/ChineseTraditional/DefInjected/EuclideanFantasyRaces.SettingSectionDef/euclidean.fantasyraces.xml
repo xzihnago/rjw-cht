@@ -1,11 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <BulkActions.label>批量操作</BulkActions.label>
-  <BulkActions.description>此模組新增的所有異種類型都適用以下設定。\n\n&lt;color=#FFEB04&gt;批量操作目前為實驗性功能，顯示值可能不準確！重置所有設定即可解決此問題。\n\n變更這些設定將覆蓋特定於異種類型的設定。&lt;/color&gt;</BulkActions.description>
+  <GenerationSectionAmazon.label>生成設定</GenerationSectionAmazon.label>
+  <GenerationSectionAmazon.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionAmazon.description>
+  <CommonGenelineSectionAmazon.label>通用基因設定</CommonGenelineSectionAmazon.label>
+  <CommonGenelineSectionAmazon.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionAmazon.description>
 
-  <UniversalGenes.label>通用基因</UniversalGenes.label>
-  <UniversalGenes.description>與所有奇幻種族異種基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</UniversalGenes.description>
+  <GenerationSectionAngel.label>生成設定</GenerationSectionAngel.label>
+  <GenerationSectionAngel.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionAngel.description>
+  <CommonGenelineSectionAngel.label>通用基因設定</CommonGenelineSectionAngel.label>
+  <CommonGenelineSectionAngel.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionAngel.description>
+  <GenelineSectionAngel.label>基因設定</GenelineSectionAngel.label>
+  <GenelineSectionAngel.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionAngel.description>
 
-  <Other.label>其他設定</Other.label>
-  <Other.description>與其他特定異種類型無關的設定。</Other.description>
+  <GenerationSectionArachne.label>生成設定</GenerationSectionArachne.label>
+  <GenerationSectionArachne.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionArachne.description>
+  <CommonGenelineSectionArachne.label>通用基因設定</CommonGenelineSectionArachne.label>
+  <CommonGenelineSectionArachne.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionArachne.description>
+  <GenelineSectionArachne.label>基因設定</GenelineSectionArachne.label>
+  <GenelineSectionArachne.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionArachne.description>
+
+  <GenerationSectionBeegirl.label>生成設定</GenerationSectionBeegirl.label>
+  <GenerationSectionBeegirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionBeegirl.description>
+  <CommonGenelineSectionBeegirl.label>通用基因設定</CommonGenelineSectionBeegirl.label>
+  <CommonGenelineSectionBeegirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionBeegirl.description>
+
+  <GenerationSectionCatgirl.label>生成設定</GenerationSectionCatgirl.label>
+  <GenerationSectionCatgirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionCatgirl.description>
+  <CommonGenelineSectionCatgirl.label>通用基因設定</CommonGenelineSectionCatgirl.label>
+  <CommonGenelineSectionCatgirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionCatgirl.description>
+
+  <GenerationSectionDeergirl.label>生成設定</GenerationSectionDeergirl.label>
+  <GenerationSectionDeergirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionDeergirl.description>
+  <CommonGenelineSectionDeergirl.label>通用基因設定</CommonGenelineSectionDeergirl.label>
+  <CommonGenelineSectionDeergirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionDeergirl.description>
+
+  <GenerationSectionDragongirl.label>生成設定</GenerationSectionDragongirl.label>
+  <GenerationSectionDragongirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionDragongirl.description>
+  <CommonGenelineSectionDragongirl.label>通用基因設定</CommonGenelineSectionDragongirl.label>
+  <CommonGenelineSectionDragongirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionDragongirl.description>
+  <GenelineSectionDragongirl.label>基因設定</GenelineSectionDragongirl.label>
+  <GenelineSectionDragongirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionDragongirl.description>
+
+  <GenerationSectionElf.label>生成設定</GenerationSectionElf.label>
+  <GenerationSectionElf.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionElf.description>
+  <CommonGenelineSectionElf.label>通用基因設定</CommonGenelineSectionElf.label>
+  <CommonGenelineSectionElf.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionElf.description>
+
+  <GenerationSectionFoxgirl.label>生成設定</GenerationSectionFoxgirl.label>
+  <GenerationSectionFoxgirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionFoxgirl.description>
+  <CommonGenelineSectionFoxgirl.label>通用基因設定</CommonGenelineSectionFoxgirl.label>
+  <CommonGenelineSectionFoxgirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionFoxgirl.description>
+  <GenelineSectionFoxgirl.label>基因設定</GenelineSectionFoxgirl.label>
+  <GenelineSectionFoxgirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionFoxgirl.description>
+
+  <GenerationSectionHarpy.label>生成設定</GenerationSectionHarpy.label>
+  <GenerationSectionHarpy.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionHarpy.description>
+  <CommonGenelineSectionHarpy.label>通用基因設定</CommonGenelineSectionHarpy.label>
+  <CommonGenelineSectionHarpy.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionHarpy.description>
+  <GenelineSectionHarpy.label>基因設定</GenelineSectionHarpy.label>
+  <GenelineSectionHarpy.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionHarpy.description>
+
+  <GenerationSectionOni.label>生成設定</GenerationSectionOni.label>
+  <GenerationSectionOni.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionOni.description>
+  <CommonGenelineSectionOni.label>通用基因設定</CommonGenelineSectionOni.label>
+  <CommonGenelineSectionOni.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionOni.description>
+  <GenelineSectionOni.label>基因設定</GenelineSectionOni.label>
+  <GenelineSectionOni.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionOni.description>
+
+  <GenerationSectionOrc.label>生成設定</GenerationSectionOrc.label>
+  <GenerationSectionOrc.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionOrc.description>
+  <CommonGenelineSectionOrc.label>通用基因設定</CommonGenelineSectionOrc.label>
+  <CommonGenelineSectionOrc.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionOrc.description>
+
+  <GenerationSectionSlimegirl.label>生成設定</GenerationSectionSlimegirl.label>
+  <GenerationSectionSlimegirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionSlimegirl.description>
+  <CommonGenelineSectionSlimegirl.label>通用基因設定</CommonGenelineSectionSlimegirl.label>
+  <CommonGenelineSectionSlimegirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionSlimegirl.description>
+  <GenelineSectionSlimegirl.label>基因設定</GenelineSectionSlimegirl.label>
+  <GenelineSectionSlimegirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionSlimegirl.description>
+
+  <GenerationSectionSuccubus.label>生成設定</GenerationSectionSuccubus.label>
+  <GenerationSectionSuccubus.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionSuccubus.description>
+  <CommonGenelineSectionSuccubus.label>通用基因設定</CommonGenelineSectionSuccubus.label>
+  <CommonGenelineSectionSuccubus.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionSuccubus.description>
+
+  <GenerationSectionWolfgirl.label>生成設定</GenerationSectionWolfgirl.label>
+  <GenerationSectionWolfgirl.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionWolfgirl.description>
+  <CommonGenelineSectionWolfgirl.label>通用基因設定</CommonGenelineSectionWolfgirl.label>
+  <CommonGenelineSectionWolfgirl.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionWolfgirl.description>
 </LanguageData>

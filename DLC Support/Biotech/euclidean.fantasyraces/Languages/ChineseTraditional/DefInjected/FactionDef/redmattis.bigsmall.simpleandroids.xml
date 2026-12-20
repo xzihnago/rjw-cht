@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EFR_AndroidUnion.label>機人聯合</EFR_AndroidUnion.label>
+  <EFR_AndroidUnion.description>一群機人的聯盟，類似於其他外鄉人聯盟。他們似乎非常重視文明行為。</EFR_AndroidUnion.description>
+  <EFR_AndroidUnion.leaderTitle>領袖</EFR_AndroidUnion.leaderTitle>
+  <EFR_AndroidUnion.messageDefendersAttacking>來自{1}的{0}正在攻擊你的{2}。</EFR_AndroidUnion.messageDefendersAttacking>
+  <EFR_AndroidUnion.pawnSingular>外鄉人</EFR_AndroidUnion.pawnSingular>
+  <EFR_AndroidUnion.pawnsPlural>外鄉人</EFR_AndroidUnion.pawnsPlural>
+</LanguageData>

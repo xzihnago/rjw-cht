@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <XenotypePatchUtils.SettingsCategory>Xenotype Patch Utils</XenotypePatchUtils.SettingsCategory>
+  <XenotypePatchUtils.Tooltip>如果啟用，此模組所做的所有操作都會顯示在除錯日誌中。\n\n這對於查看撰寫 XML 補丁時發生的情況非常有幫助，只要記得在完成後將其關閉！</XenotypePatchUtils.Tooltip>
+</LanguageData>

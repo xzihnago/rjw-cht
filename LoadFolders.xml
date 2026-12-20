@@ -35,12 +35,9 @@
     <li IfModActive="c0ffee.rjw.events">DLC Support/Ideology/c0ffee.rjw.events</li>
     <li IfModActive="rjw.sexperience.ideology">DLC Support/Ideology/rjw.sexperience.ideology</li>
     <!-- Biotech -->
-    <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces</li>
-    <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_ideology</li>
-    <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_rim.job.world</li>
-    <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_sarg.alphagenes</li>
-    <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_redmattis.bigsmall.core</li>
-    <li IfModActive="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces_3hstltd.wolf.gene</li>
+    <li IfModActiveAll="euclidean.fantasyraces">DLC Support/Biotech/euclidean.fantasyraces</li>
+    <li IfModActiveAll="euclidean.fantasyraces,rim.job.world">DLC Support/Biotech/euclidean.fantasyraces_rim.job.world</li>
+    <li IfModActiveAll="euclidean.fantasyraces,mireia.bodies">DLC Support/Biotech/euclidean.fantasyraces_mireia.bodies</li>
     <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes</li>
     <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_vegapnk.cumpilation</li>
     <li IfModActive="vegapnk.rjw.genes">DLC Support/Biotech/vegapnk.rjw.genes_asmr.rjw.racesupport</li>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <GenerationSectionAndroid.label>生成設定</GenerationSectionAndroid.label>
+  <GenerationSectionAndroid.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenerationSectionAndroid.description>
+  <CommonGenelineSectionAndroid.label>通用基因設定</CommonGenelineSectionAndroid.label>
+  <CommonGenelineSectionAndroid.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</CommonGenelineSectionAndroid.description>
+  <GenelineSectionAndroid.label>基因設定</GenelineSectionAndroid.label>
+  <GenelineSectionAndroid.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</GenelineSectionAndroid.description>
+</LanguageData>

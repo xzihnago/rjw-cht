@@ -2,4 +2,7 @@
 <LanguageData>
   <Core.label>核心</Core.label>
   <Core.description>所有異種的核心設定。</Core.description>
+
+  <Other.label>其他</Other.label>
+  <Other.description>其他內容。</Other.description>
 </LanguageData>

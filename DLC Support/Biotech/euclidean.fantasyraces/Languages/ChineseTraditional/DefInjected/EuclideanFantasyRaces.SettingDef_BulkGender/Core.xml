@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BulkGender.label>性別</BulkGender.label>
+  <BulkGender.description>設定所有幻想種族異種人的生成性別。</BulkGender.description>
+  <BulkGender.buttonTooltipX>將所有幻想種族異種設定為以{GENDER}生成。</BulkGender.buttonTooltipX>
+  <BulkGender.buttonTooltipY>將所有幻想種族異種設定為以任意性別生成。</BulkGender.buttonTooltipY>
+  <BulkGender.buttonTooltipDefault>將每個幻想種族異種設定為以預設性別生成。</BulkGender.buttonTooltipDefault>
+  <BulkGender.mixedValueLabel>混合</BulkGender.mixedValueLabel>
+</LanguageData>

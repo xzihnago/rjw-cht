@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <Support.label>支援</Support.label>
+  <Support.description>如果你有錯誤要回報，或只是需要使用此模組的協助，我很樂意幫忙！你可以在 RJW Discord 上私訊我（@Euclidean），你可以透過右上角的按鈕加入。\n\n如果你想支持我，你的好話就足夠了 :) 如果你想以&lt;i&gt;金錢&lt;/i&gt;支持我，請保留你的錢或給予其他模組作者，外面有很多值得支持的優秀作者！</Support.description>
+
+  <YapYapYap.label>感謝</YapYapYap.label>
+  <YapYapYap.description>感謝你遊玩 Fantasy Races，並且更感謝你一路讀到這裡的模組設定 &lt;3\n\n我自 2023 年以來一直在製作這個模組，並且感謝所有支持我並幫助塑造 Fantasy Races 成為今天這個模組的人。</YapYapYap.description>
+
+  <Credits.label>致謝</Credits.label>
+  <Credits.description><![CDATA[- Ed86、AblativeAbsolute，以及所有其他 RJW 開發者。
+- Sarg Bjornson 為 Alpha Genes。
+- RedMattis 為 Big and Small。
+- NachoToast 為 Xenotype Patch Utils。
+- Tynan Sylvester 與 Ludeon 團隊為 RimWorld。
+- Ryufais 為所有技術支援。
+- actedcurver 為西班牙語翻譯。
+- m4conazao 為法語翻譯。
+- LVKavidya 為簡體中文翻譯。
+
+<color=gray>Fantasy Races 是在沒有任何 AI 或 AI 協助的情況下製作的。</color>]]></Credits.description>
+</LanguageData>

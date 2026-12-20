@@ -40,7 +40,7 @@ RJW 與部分附加模組的中文化。<br />
 | `1.6` [RJW-Events](https://gitgud.io/Nalzurin/rjw-events)                               | `7c8a853` `2025-09-04` | 完整                         |
 | `1.6` [RJW Sexperience Ideology](https://gitgud.io/amevarashi/rjw-sexperience-ideology) | `a8a17fe` `2026-03-11` | 完整                         |
 | Biotech                                                                                 |                        |                              |
-| `1.6` [Fantasy Races](https://gitgud.io/Euclidean/Fantasy-Races)                        | `1f79872` `2026-07-20` | 完整                         |
+| `1.7` [Fantasy Races](https://gitgud.io/Euclidean/Fantasy-Races)                        | `fb25271` `2026-12-14` | 完整                         |
 | `1.6` [RJW Genes](https://github.com/vegapnk/RJW-Genes)                                 | `324a567` `2026-10-14` | 完整（部分跨模組支援未翻譯） |
 
 | More RJW Mechanics                                                                                        | 版本                   | 備註 |

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AngelHasHerbivore.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</AngelHasHerbivore.description>
+
+  <ArachneHasSpiderBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</ArachneHasSpiderBody.description>
+  <ArachneHasInsectJellyProduction.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</ArachneHasInsectJellyProduction.description>
+
+  <OniHasCarnivore.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</OniHasCarnivore.description>
+</LanguageData>

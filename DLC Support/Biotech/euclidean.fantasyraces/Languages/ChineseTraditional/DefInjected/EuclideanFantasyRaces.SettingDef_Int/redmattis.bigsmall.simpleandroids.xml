@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AndroidMaxSpawnAge.label>最大生成年齡</AndroidMaxSpawnAge.label>
+  <AndroidMaxSpawnAge.description>新生成的{XENOTYPE}異種人年齡永遠不會超過此值。\n\n如果您認為具有不老基因的異種人年齡過大會破壞沉浸感，或者它與其他模組存在衝突，可以在此處進行設定。</AndroidMaxSpawnAge.description>
+  <AndroidMaxSpawnAge.valueLabel>{VALUE} 歲</AndroidMaxSpawnAge.valueLabel>
+  <AndroidMaxSpawnAge.maxValueLabel>無</AndroidMaxSpawnAge.maxValueLabel>
+  <AndroidMaxSpawnAge.oneValueLabel>1 歲</AndroidMaxSpawnAge.oneValueLabel>
+</LanguageData>

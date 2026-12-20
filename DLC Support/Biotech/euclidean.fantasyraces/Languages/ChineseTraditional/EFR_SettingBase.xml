@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EFR_XenotypeTabBase.description>{XENOTYPE}異種的設定。</EFR_XenotypeTabBase.description>
+
+  <!--
+    MARK: Generation
+  -->
+
+  <EFR_GenerationSectionBase.label>生成設定</EFR_GenerationSectionBase.label>
+  <EFR_GenerationSectionBase.description>與{XENOTYPE}異種人生成相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</EFR_GenerationSectionBase.description>
+
+  <EFR_MaxSpawnAgeBase.label>最大生成年齡</EFR_MaxSpawnAgeBase.label>
+  <EFR_MaxSpawnAgeBase.description>新生成的{XENOTYPE}異種人年齡永遠不會超過此值。\n\n如果您認為具有不老基因的異種人年齡過大會破壞沉浸感，或者它與其他模組存在衝突，可以在此處進行設定。</EFR_MaxSpawnAgeBase.description>
+  <EFR_MaxSpawnAgeBase.valueLabel>{VALUE} 歲</EFR_MaxSpawnAgeBase.valueLabel>
+  <EFR_MaxSpawnAgeBase.maxValueLabel>無</EFR_MaxSpawnAgeBase.maxValueLabel>
+  <EFR_MaxSpawnAgeBase.oneValueLabel>1 歲</EFR_MaxSpawnAgeBase.oneValueLabel>
+
+  <EFR_GenderBase.label>性別</EFR_GenderBase.label>
+  <EFR_GenderBase.description>設定所有{XENOTYPE}異種人的生成性別。</EFR_GenderBase.description>
+
+  <EFR_FutaBase.label>雙性女性</EFR_FutaBase.label>
+  <EFR_FutaBase.description>設定所有女性{XENOTYPE}異種人是否也具有相應的男性生殖器。</EFR_FutaBase.description>
+
+  <EFR_TraitsBase.label>特性</EFR_TraitsBase.label>
+  <EFR_TraitsBase.description>設定所有{XENOTYPE}異種人應該擁有的特性。</EFR_TraitsBase.description>
+
+  <!--
+    MARK: C Geneline
+  -->
+
+  <EFR_CommonGenelineSectionBase.label>通用基因設定</EFR_CommonGenelineSectionBase.label>
+  <EFR_CommonGenelineSectionBase.description>與{XENOTYPE}異種人擁有的基因相關的設定。\n\n&lt;color=#87F6F6&gt;更改這些設定不會影響現有人物。&lt;/color&gt;</EFR_CommonGenelineSectionBase.description>
+
+  <EFR_EnabledGeneBase.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</EFR_EnabledGeneBase.description>
+
+  <EFR_EnabledGeneBaseModded.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</EFR_EnabledGeneBaseModded.description>
+
+  <EFR_AgelessBase.description ParentName="EFR_EnabledGeneBase"></EFR_AgelessBase.description>
+  <EFR_DiseaseFreeBase.description ParentName="EFR_EnabledGeneBase"></EFR_DiseaseFreeBase.description>
+  <EFR_GraylessHairBase.description ParentName="EFR_EnabledGeneBase"></EFR_GraylessHairBase.description>
+  <EFR_BeardlessBase.description ParentName="EFR_EnabledGeneBase"></EFR_BeardlessBase.description>
+  <EFR_SterileBase.description ParentName="EFR_EnabledGeneBase"></EFR_SterileBase.description>
+  <EFR_DeathlessBase.description ParentName="EFR_EnabledGeneBase"></EFR_DeathlessBase.description>
+  <EFR_StandardBodyBase.description ParentName="EFR_EnabledGeneBase"></EFR_StandardBodyBase.description>
+  <EFR_ThinBodyBase.description ParentName="EFR_EnabledGeneBase"></EFR_ThinBodyBase.description>
+  <EFR_FatBodyBase.description ParentName="EFR_EnabledGeneBase"></EFR_FatBodyBase.description>
+  <EFR_HulkBodyBase.description ParentName="EFR_EnabledGeneBase"></EFR_HulkBodyBase.description>
+
+  <!--
+    MARK: Geneline
+  -->
+
+  <EFR_GenelineSectionBase.label>基因設定</EFR_GenelineSectionBase.label>
+  <EFR_GenelineSectionBase.description ParentName="EFR_CommonGenelineSectionBase"></EFR_GenelineSectionBase.description>
+</LanguageData>

@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
+  <ArachneEggClutchSize.label>每次產卵量</ArachneEggClutchSize.label>
+  <ArachneEggClutchSize.description>每次產卵會產生多少顆卵。</ArachneEggClutchSize.description>
+
   <ArachneEggProductionInterval.label>造卵間隔</ArachneEggProductionInterval.label>
-  <ArachneEggProductionInterval.description>阿拉克涅陰道多久會造卵一次。\n\n&lt;color=#87F6F6&gt;現有的陰道只有在下一次造卵後才會更新。&lt;/color&gt;</ArachneEggProductionInterval.description>
+  <ArachneEggProductionInterval.description>{XENOTYPE}陰道多久會造卵一次。\n\n&lt;color=#87F6F6&gt;現有的陰道只有在下一次造卵後才會更新。&lt;/color&gt;</ArachneEggProductionInterval.description>
 
   <ArachneEggCooldown.label>產卵後冷卻</ArachneEggCooldown.label>
-  <ArachneEggCooldown.description>阿拉克涅陰道在成功產卵後會暫停造卵多久。\n\n現有冷卻時間不受影響。</ArachneEggCooldown.description>
+  <ArachneEggCooldown.description>{XENOTYPE}陰道在成功產卵後會暫停造卵多久。\n\n現有冷卻時間不受影響。</ArachneEggCooldown.description>
 
+
+  <HarpyEggClutchSize.label>每次產卵量</HarpyEggClutchSize.label>
+  <HarpyEggClutchSize.description>每次產卵會產生多少顆卵。</HarpyEggClutchSize.description>
 
   <HarpyEggProductionInterval.label>造卵間隔</HarpyEggProductionInterval.label>
-  <HarpyEggProductionInterval.description>哈比陰道多久會造卵一次。\n\n&lt;color=#87F6F6&gt;現有的陰道只有在下一次造卵後才會更新。&lt;/color&gt;</HarpyEggProductionInterval.description>
+  <HarpyEggProductionInterval.description>{XENOTYPE}陰道多久會造卵一次。\n\n&lt;color=#87F6F6&gt;現有的陰道只有在下一次造卵後才會更新。&lt;/color&gt;</HarpyEggProductionInterval.description>
 
   <HarpyEggCooldown.label>產卵後冷卻</HarpyEggCooldown.label>
-  <HarpyEggCooldown.description>哈比陰道在成功產卵後會暫停造卵多久。\n\n現有冷卻時間不受影響。</HarpyEggCooldown.description>
+  <HarpyEggCooldown.description>{XENOTYPE}陰道在成功產卵後會暫停造卵多久。\n\n現有冷卻時間不受影響。</HarpyEggCooldown.description>
 </LanguageData>

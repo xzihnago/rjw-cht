@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BulkMaximumSpawnAge.label>最大生成年齡</BulkMaximumSpawnAge.label>
+  <BulkMaximumSpawnAge.description>更新所有幻想種族異種的最大生成年齡。\n\n新生成的幻想種族異種人年齡永遠不會超過此值。\n\n如果您認為具有不老基因的異種人年齡過大會破壞沉浸感，或者它與其他模組存在衝突，可以在此處進行設定。</BulkMaximumSpawnAge.description>
+  <BulkMaximumSpawnAge.mixedValueLabel>混合</BulkMaximumSpawnAge.mixedValueLabel>
+</LanguageData>

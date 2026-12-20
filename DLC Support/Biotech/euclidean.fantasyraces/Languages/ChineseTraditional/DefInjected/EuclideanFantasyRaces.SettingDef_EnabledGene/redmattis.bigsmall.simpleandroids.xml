@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AndroidHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AndroidHasAgeless.description>
+  <AndroidHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AndroidHasDiseaseFree.description>
+  <AndroidHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AndroidHasSterile.description>
+  <AndroidHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AndroidHasDeathless.description>
+  <AndroidHasFuelDiet.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</AndroidHasFuelDiet.description>
+
+  <AndroidHasFacialAnimationsDisabled.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AndroidHasFacialAnimationsDisabled.description>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <BulkFuta.label>雙性女性</BulkFuta.label>
+  <BulkFuta.description>設定所有女性幻想種族異種人是否也具有相應的男性生殖器。</BulkFuta.description>
+  <BulkFuta.buttonTooltipNone>將所有幻想種族異種設定為女性不具有男性生殖器。</BulkFuta.buttonTooltipNone>
+  <BulkFuta.buttonTooltipDefault>將所有幻想種族異種雙性女性設定為預設值。</BulkFuta.buttonTooltipDefault>
+  <BulkFuta.buttonTooltipAll>將所有幻想種族異種設定為女性具有男性生殖器。</BulkFuta.buttonTooltipAll>
+</LanguageData>

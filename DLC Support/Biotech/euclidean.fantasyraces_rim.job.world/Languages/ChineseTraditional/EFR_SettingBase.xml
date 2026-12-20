@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <EFR_RJW_EggSectionBase.label>卵設定</EFR_RJW_EggSectionBase.label>
+  <EFR_RJW_EggSectionBase.description>與{XENOTYPE}異種人的產卵／孵化相關的設定。</EFR_RJW_EggSectionBase.description>
+
+  <EFR_RJW_EggClutchSizeBase.label>每次產卵量</EFR_RJW_EggClutchSizeBase.label>
+  <EFR_RJW_EggClutchSizeBase.description>每次產卵會產生多少顆卵。</EFR_RJW_EggClutchSizeBase.description>
+
+  <EFR_RJW_EggRelationsBase.label>卵後代關係</EFR_RJW_EggRelationsBase.label>
+  <EFR_RJW_EggRelationsBase.description>是否讓{XENOTYPE}異種人與卵生後代形成正常的親子關係。\n\n&lt;color=#87F6F6&gt;更改此設定不會影響現有的關係。&lt;/color&gt;</EFR_RJW_EggRelationsBase.description>
+
+  <EFR_RJW_EggMinSpawnAgeBase.label>最低孵化年齡</EFR_RJW_EggMinSpawnAgeBase.label>
+  <EFR_RJW_EggMinSpawnAgeBase.description>{XENOTYPE}異種人的卵生後代在孵化時的最低年齡。\n\n此設定將在最大孵化年齡設定之後生效。</EFR_RJW_EggMinSpawnAgeBase.description>
+  <EFR_RJW_EggMinSpawnAgeBase.valueLabel>{VALUE} 歲</EFR_RJW_EggMinSpawnAgeBase.valueLabel>
+  <EFR_RJW_EggMinSpawnAgeBase.maxValueLabel>無</EFR_RJW_EggMinSpawnAgeBase.maxValueLabel>
+  <EFR_RJW_EggMinSpawnAgeBase.oneValueLabel>1 歲</EFR_RJW_EggMinSpawnAgeBase.oneValueLabel>
+
+  <EFR_RJW_EggMinSpawnAgeExcludeColonistsBase.label>最低孵化年齡排除殖民者</EFR_RJW_EggMinSpawnAgeExcludeColonistsBase.label>
+  <EFR_RJW_EggMinSpawnAgeExcludeColonistsBase.description>是否忽略玩家派系的{XENOTYPE}異種人卵生後代的最低孵化年齡設定。</EFR_RJW_EggMinSpawnAgeExcludeColonistsBase.description>
+
+  <EFR_RJW_HideGrowthEventsBase.label>隱藏成長事件</EFR_RJW_HideGrowthEventsBase.label>
+  <EFR_RJW_HideGrowthEventsBase.description>是否在{XENOTYPE}異種人達到設定的最低孵化年齡時抑制成長事件通知。\n\n僅當最低孵化年齡大於 0 時才有效。</EFR_RJW_HideGrowthEventsBase.description>
+</LanguageData>

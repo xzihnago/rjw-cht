@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- Abstract
+  <EFR_CommonGenelineSettingBase.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</EFR_CommonGenelineSettingBase.buttonTooltipNone>
+  <EFR_CommonGenelineSettingBase.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</EFR_CommonGenelineSettingBase.buttonTooltipDefault>
+  <EFR_CommonGenelineSettingBase.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</EFR_CommonGenelineSettingBase.buttonTooltipAll>
+  <EFR_CommonGenelineSettingBase.description>設定所有幻想種族異種是否擁有{GENE}基因。</EFR_CommonGenelineSettingBase.description>
+  -->
+
+  <AllXenotypesHaveAgeless.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveAgeless.buttonTooltipNone>
+  <AllXenotypesHaveAgeless.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveAgeless.buttonTooltipDefault>
+  <AllXenotypesHaveAgeless.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveAgeless.buttonTooltipAll>
+  <AllXenotypesHaveAgeless.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveAgeless.description>
+
+  <AllXenotypesHaveDiseaseFree.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveDiseaseFree.buttonTooltipNone>
+  <AllXenotypesHaveDiseaseFree.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveDiseaseFree.buttonTooltipDefault>
+  <AllXenotypesHaveDiseaseFree.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveDiseaseFree.buttonTooltipAll>
+  <AllXenotypesHaveDiseaseFree.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveDiseaseFree.description>
+
+  <AllXenotypesHaveGraylessHair.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveGraylessHair.buttonTooltipNone>
+  <AllXenotypesHaveGraylessHair.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveGraylessHair.buttonTooltipDefault>
+  <AllXenotypesHaveGraylessHair.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveGraylessHair.buttonTooltipAll>
+  <AllXenotypesHaveGraylessHair.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveGraylessHair.description>
+
+  <AllXenotypesHaveNoBeard.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveNoBeard.buttonTooltipNone>
+  <AllXenotypesHaveNoBeard.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveNoBeard.buttonTooltipDefault>
+  <AllXenotypesHaveNoBeard.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveNoBeard.buttonTooltipAll>
+  <AllXenotypesHaveNoBeard.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveNoBeard.description>
+
+  <AllXenotypesHaveSterile.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveSterile.buttonTooltipNone>
+  <AllXenotypesHaveSterile.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveSterile.buttonTooltipDefault>
+  <AllXenotypesHaveSterile.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveSterile.buttonTooltipAll>
+  <AllXenotypesHaveSterile.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveSterile.description>
+
+  <AllXenotypesHaveDeathless.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveDeathless.buttonTooltipNone>
+  <AllXenotypesHaveDeathless.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveDeathless.buttonTooltipDefault>
+  <AllXenotypesHaveDeathless.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveDeathless.buttonTooltipAll>
+  <AllXenotypesHaveDeathless.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveDeathless.description>
+
+  <AllXenotypesHaveStandardBody.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveStandardBody.buttonTooltipNone>
+  <AllXenotypesHaveStandardBody.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveStandardBody.buttonTooltipDefault>
+  <AllXenotypesHaveStandardBody.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveStandardBody.buttonTooltipAll>
+  <AllXenotypesHaveStandardBody.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveStandardBody.description>
+
+  <AllXenotypesHaveThinBody.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveThinBody.buttonTooltipNone>
+  <AllXenotypesHaveThinBody.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveThinBody.buttonTooltipDefault>
+  <AllXenotypesHaveThinBody.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveThinBody.buttonTooltipAll>
+  <AllXenotypesHaveThinBody.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveThinBody.description>
+
+  <AllXenotypesHaveFatBody.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveFatBody.buttonTooltipNone>
+  <AllXenotypesHaveFatBody.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveFatBody.buttonTooltipDefault>
+  <AllXenotypesHaveFatBody.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveFatBody.buttonTooltipAll>
+  <AllXenotypesHaveFatBody.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveFatBody.description>
+
+  <AllXenotypesHaveHulkBody.buttonTooltipNone>將所有幻想種族異種的{GENE}基因移除。</AllXenotypesHaveHulkBody.buttonTooltipNone>
+  <AllXenotypesHaveHulkBody.buttonTooltipDefault>恢復所有幻想種族異種的{GENE}基因預設值。</AllXenotypesHaveHulkBody.buttonTooltipDefault>
+  <AllXenotypesHaveHulkBody.buttonTooltipAll>將{GENE}基因賦予所有幻想種族異種。</AllXenotypesHaveHulkBody.buttonTooltipAll>
+  <AllXenotypesHaveHulkBody.description>設定所有幻想種族異種是否擁有{GENE}基因。</AllXenotypesHaveHulkBody.description>
+</LanguageData>

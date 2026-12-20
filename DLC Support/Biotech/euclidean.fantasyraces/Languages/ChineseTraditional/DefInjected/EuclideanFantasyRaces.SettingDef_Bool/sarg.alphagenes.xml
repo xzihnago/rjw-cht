@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ArachneHasJellySacs.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</ArachneHasJellySacs.description>
+
+  <DragongirlHasDrakonoriBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），該基因可能會覆蓋身體重繪模組。</DragongirlHasDrakonoriBody.description>
+  <DragongirlHasDrakonoriHead.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），如果使用 {FacialAnimation} 之類的模組，則不會注意到這一點。</DragongirlHasDrakonoriHead.description>
+  <DragongirlHasDrakonoriHorns.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），該基因明顯比生機的迷你角大得多。</DragongirlHasDrakonoriHorns.description>
+  <DragongirlHasDrakonoriTail.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），這會導致其翅膀出現一些奇怪的圖型重疊問題。</DragongirlHasDrakonoriTail.description>
+
+  <FoxgirlHasFoxFace.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），如果使用 {FacialAnimation} 之類的模組，則不會注意到這一點。</FoxgirlHasFoxFace.description>
+
+  <HarpyHasEggLaying.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），這與 RJW 產卵機制完全無關。</HarpyHasEggLaying.description>
+
+  <SlimegirlHasSlimeBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}），該基因可能會覆蓋身體重繪模組。</SlimegirlHasSlimeBody.description>
+
+  <SlimegirlHasAsexualFission.description>設定{XENOTYPE}異種是否擁有{GENE}基因（來自{MOD}）。</SlimegirlHasAsexualFission.description>
+  <SlimegirlHasAsexualFissionRelations.label>無性裂殖後代關係</SlimegirlHasAsexualFissionRelations.label>
+  <SlimegirlHasAsexualFissionRelations.description>是否讓{XENOTYPE}異種人與無性裂殖後代形成正常的親子關係。\n\n&lt;color=#87F6F6&gt;更改此設定不會影響現有的關係。&lt;/color&gt;</SlimegirlHasAsexualFissionRelations.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ReplaceEarShaders.label>使用毛髮顏色渲染貓／狗耳朵</ReplaceEarShaders.label>
+  <ReplaceEarShaders.description>是否使用毛髮顏色而非皮膚顏色來渲染貓耳和垂耳。如果存在，靈狐耳與惡魔耳（來自 {AlphaGenes}）也會受到影響。\n\n如果你已經在使用會這樣做的模組（例如 {CuterBiotech}），此設定將不會有任何效果。</ReplaceEarShaders.description>
+
+  <ShowMissingMods.label>啟動時顯示缺少的模組</ShowMissingMods.label>
+  <ShowMissingMods.description>是否在遊戲啟動時顯示有關缺少推薦模組的資訊對話框。</ShowMissingMods.description>
+
+  <UniformXenotypeChances.label>統一異種人機率</UniformXenotypeChances.label>
+  <UniformXenotypeChances.description>混合幻想種族部落是否對所有幻想種族異種人具有相同的生成機率。啟用表示所有異種人出現的機率相同；停用則使用機率加權，因此某些異種人會比其他異種人更稀有。</UniformXenotypeChances.description>
+</LanguageData>

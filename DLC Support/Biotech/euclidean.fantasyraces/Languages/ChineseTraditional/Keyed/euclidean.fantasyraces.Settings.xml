@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-  <EFR.SettingsCategory>奇幻種族</EFR.SettingsCategory>
+  <EFR.SettingsCategory>幻想種族</EFR.SettingsCategory>
 
   <EFR.Highlight>高亮</EFR.Highlight>
   <EFR.StopHighlighting>停止高亮</EFR.StopHighlighting>
@@ -8,6 +8,8 @@
   <EFR.Undo>撤銷</EFR.Undo>
 
   <EFR.EmptyString></EFR.EmptyString>
+
+  <EFR.SetTo>設定為…</EFR.SetTo>
 
   <!-- Requires Restart (Single) -->
 

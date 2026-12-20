@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AndroidGender.label>性別</AndroidGender.label>
+  <AndroidGender.description>設定所有{XENOTYPE}異種人的生成性別。</AndroidGender.description>
+</LanguageData>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AmazonHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasAgeless.description>
+  <AmazonHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasDiseaseFree.description>
+  <AmazonHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasGraylessHair.description>
+  <AmazonHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasBeardless.description>
+  <AmazonHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasSterile.description>
+  <AmazonHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasDeathless.description>
+  <AmazonHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasStandardBody.description>
+  <AmazonHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasThinBody.description>
+  <AmazonHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasFatBody.description>
+  <AmazonHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AmazonHasHulkBody.description>
+
+  <AngelHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasAgeless.description>
+  <AngelHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasDiseaseFree.description>
+  <AngelHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasGraylessHair.description>
+  <AngelHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasBeardless.description>
+  <AngelHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasSterile.description>
+  <AngelHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasDeathless.description>
+  <AngelHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasStandardBody.description>
+  <AngelHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasThinBody.description>
+  <AngelHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasFatBody.description>
+  <AngelHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</AngelHasHulkBody.description>
+
+  <ArachneHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasAgeless.description>
+  <ArachneHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasDiseaseFree.description>
+  <ArachneHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasGraylessHair.description>
+  <ArachneHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasBeardless.description>
+  <ArachneHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasSterile.description>
+  <ArachneHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasDeathless.description>
+  <ArachneHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasStandardBody.description>
+  <ArachneHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasThinBody.description>
+  <ArachneHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasFatBody.description>
+  <ArachneHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ArachneHasHulkBody.description>
+
+  <BeegirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasAgeless.description>
+  <BeegirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasDiseaseFree.description>
+  <BeegirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasGraylessHair.description>
+  <BeegirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasBeardless.description>
+  <BeegirlHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasSterile.description>
+  <BeegirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasDeathless.description>
+  <BeegirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasStandardBody.description>
+  <BeegirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasThinBody.description>
+  <BeegirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasFatBody.description>
+  <BeegirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</BeegirlHasHulkBody.description>
+
+  <CatgirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasAgeless.description>
+  <CatgirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasDiseaseFree.description>
+  <CatgirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasGraylessHair.description>
+  <CatgirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasBeardless.description>
+  <CatgirlHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasSterile.description>
+  <CatgirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasDeathless.description>
+  <CatgirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasStandardBody.description>
+  <CatgirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasThinBody.description>
+  <CatgirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasFatBody.description>
+  <CatgirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</CatgirlHasHulkBody.description>
+
+  <DeergirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasAgeless.description>
+  <DeergirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasDiseaseFree.description>
+  <DeergirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasGraylessHair.description>
+  <DeergirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasBeardless.description>
+  <DeergirlHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasSterile.description>
+  <DeergirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasDeathless.description>
+  <DeergirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasStandardBody.description>
+  <DeergirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasThinBody.description>
+  <DeergirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasFatBody.description>
+  <DeergirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DeergirlHasHulkBody.description>
+
+  <DragongirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasAgeless.description>
+  <DragongirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasDiseaseFree.description>
+  <DragongirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasGraylessHair.description>
+  <DragongirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasBeardless.description>
+  <DragongirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasDeathless.description>
+  <DragongirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasStandardBody.description>
+  <DragongirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasThinBody.description>
+  <DragongirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasFatBody.description>
+  <DragongirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</DragongirlHasHulkBody.description>
+
+  <ElfHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasAgeless.description>
+  <ElfHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasDiseaseFree.description>
+  <ElfHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasGraylessHair.description>
+  <ElfHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasBeardless.description>
+  <ElfHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasSterile.description>
+  <ElfHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasDeathless.description>
+  <ElfHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasStandardBody.description>
+  <ElfHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasThinBody.description>
+  <ElfHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasFatBody.description>
+  <ElfHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</ElfHasHulkBody.description>
+
+  <FoxgirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasAgeless.description>
+  <FoxgirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasDiseaseFree.description>
+  <FoxgirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasGraylessHair.description>
+  <FoxgirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasBeardless.description>
+  <FoxgirlHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasSterile.description>
+  <FoxgirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasDeathless.description>
+  <FoxgirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasStandardBody.description>
+  <FoxgirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasThinBody.description>
+  <FoxgirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasFatBody.description>
+  <FoxgirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</FoxgirlHasHulkBody.description>
+
+  <HarpyHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasAgeless.description>
+  <HarpyHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasDiseaseFree.description>
+  <HarpyHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasGraylessHair.description>
+  <HarpyHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasBeardless.description>
+  <HarpyHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasSterile.description>
+  <HarpyHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasDeathless.description>
+  <HarpyHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasStandardBody.description>
+  <HarpyHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasThinBody.description>
+  <HarpyHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasFatBody.description>
+  <HarpyHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</HarpyHasHulkBody.description>
+
+  <OniHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasAgeless.description>
+  <OniHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasDiseaseFree.description>
+  <OniHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasGraylessHair.description>
+  <OniHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasBeardless.description>
+  <OniHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasSterile.description>
+  <OniHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasDeathless.description>
+  <OniHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasStandardBody.description>
+  <OniHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasThinBody.description>
+  <OniHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasFatBody.description>
+  <OniHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OniHasHulkBody.description>
+
+  <OrcHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasAgeless.description>
+  <OrcHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasDiseaseFree.description>
+  <OrcHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasGraylessHair.description>
+  <OrcHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasBeardless.description>
+  <OrcHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasSterile.description>
+  <OrcHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasDeathless.description>
+  <OrcHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasStandardBody.description>
+  <OrcHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasThinBody.description>
+  <OrcHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasFatBody.description>
+  <OrcHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</OrcHasHulkBody.description>
+
+  <SlimegirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasAgeless.description>
+  <SlimegirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasDiseaseFree.description>
+  <SlimegirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasGraylessHair.description>
+  <SlimegirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasBeardless.description>
+  <SlimegirlHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasSterile.description>
+  <SlimegirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasDeathless.description>
+  <SlimegirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasStandardBody.description>
+  <SlimegirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasThinBody.description>
+  <SlimegirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasFatBody.description>
+  <SlimegirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SlimegirlHasHulkBody.description>
+
+  <SuccubusHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasAgeless.description>
+  <SuccubusHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasDiseaseFree.description>
+  <SuccubusHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasGraylessHair.description>
+  <SuccubusHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasBeardless.description>
+  <SuccubusHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasSterile.description>
+  <SuccubusHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasDeathless.description>
+  <SuccubusHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasStandardBody.description>
+  <SuccubusHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasThinBody.description>
+  <SuccubusHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasFatBody.description>
+  <SuccubusHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</SuccubusHasHulkBody.description>
+
+  <WolfgirlHasAgeless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasAgeless.description>
+  <WolfgirlHasDiseaseFree.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasDiseaseFree.description>
+  <WolfgirlHasGraylessHair.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasGraylessHair.description>
+  <WolfgirlHasBeardless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasBeardless.description>
+  <WolfgirlHasSterile.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasSterile.description>
+  <WolfgirlHasDeathless.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasDeathless.description>
+  <WolfgirlHasStandardBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasStandardBody.description>
+  <WolfgirlHasThinBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasThinBody.description>
+  <WolfgirlHasFatBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasFatBody.description>
+  <WolfgirlHasHulkBody.description>設定{XENOTYPE}異種是否擁有{GENE}基因。</WolfgirlHasHulkBody.description>
+</LanguageData>

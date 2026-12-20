@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <AndroidFuta.label>雙性女性</AndroidFuta.label>
+  <AndroidFuta.description>設定所有女性{XENOTYPE}異種人是否也具有相應的男性生殖器。</AndroidFuta.description>
+
+  <RemoveSimplyRobotsContent.label>隱藏 Big and Small - Simply Robots 的其他異種人</RemoveSimplyRobotsContent.label>
+  <RemoveSimplyRobotsContent.description>這將把 Big and Small - Simply Robots 添加的所有異種人的生成權重設為 0，這意味著你（希望）不會在他們專屬的派系之外看到他們生成。\n\n如果你更喜歡只玩機器人而不想要該模組的其他內容，請根據自己的喜好使用。</RemoveSimplyRobotsContent.description>
+</LanguageData>
